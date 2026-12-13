@@ -1,0 +1,3398 @@
+{
+  "libmain.so": {
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "__register_atfork@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAtfork"
+    },
+    "malloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "malloc"
+    },
+    "memcpy@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcpy"
+    },
+    "free@LIBC": {
+      "library": "libc.so",
+      "implementation": "free"
+    },
+    "dlsym@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlSym"
+    },
+    "dlclose@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlClose"
+    },
+    "snprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "snprintf"
+    },
+    "dlopen@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlOpen"
+    },
+    "dlerror@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlError"
+    },
+    "__stack_chk_fail@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStackFail"
+    }
+  },
+  "libunity.so": {
+    "memset@LIBC": {
+      "library": "libc.so",
+      "implementation": "memset"
+    },
+    "longjmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "longjmp"
+    },
+    "malloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "malloc"
+    },
+    "realloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "realloc"
+    },
+    "free@LIBC": {
+      "library": "libc.so",
+      "implementation": "free"
+    },
+    "strdup@LIBC": {
+      "library": "libc.so",
+      "implementation": "strdup"
+    },
+    "calloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "calloc"
+    },
+    "fread@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fread"
+    },
+    "stdout@LIBC": {
+      "library": "libc.so",
+      "implementation": "guest_stdout"
+    },
+    "fwrite@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fwrite"
+    },
+    "stderr@LIBC": {
+      "library": "libc.so",
+      "implementation": "guest_stderr"
+    },
+    "stdin@LIBC": {
+      "library": "libc.so",
+      "implementation": "guest_stdin"
+    },
+    "__sF@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStandardFiles"
+    },
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "__register_atfork@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAtfork"
+    },
+    "__stack_chk_fail@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStackFail"
+    },
+    "strlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "strlen"
+    },
+    "acosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "acosf"
+    },
+    "sincosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "guestSincosf"
+    },
+    "powf@LIBC": {
+      "library": "libm.so",
+      "implementation": "powf"
+    },
+    "strcpy@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcpy"
+    },
+    "atan2f@LIBC": {
+      "library": "libm.so",
+      "implementation": "atan2f"
+    },
+    "acos@LIBC": {
+      "library": "libm.so",
+      "implementation": "acos"
+    },
+    "sincos@LIBC": {
+      "library": "libm.so",
+      "implementation": "guestSincos"
+    },
+    "atan2@LIBC": {
+      "library": "libm.so",
+      "implementation": "atan2"
+    },
+    "tan@LIBC": {
+      "library": "libm.so",
+      "implementation": "tan"
+    },
+    "strcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcmp"
+    },
+    "sinf@LIBC": {
+      "library": "libm.so",
+      "implementation": "sinf"
+    },
+    "setjmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "setjmp"
+    },
+    "expf@LIBC": {
+      "library": "libm.so",
+      "implementation": "expf"
+    },
+    "logf@LIBC": {
+      "library": "libm.so",
+      "implementation": "logf"
+    },
+    "cosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "cosf"
+    },
+    "log2f@LIBC": {
+      "library": "libm.so",
+      "implementation": "log2f"
+    },
+    "tanf@LIBC": {
+      "library": "libm.so",
+      "implementation": "tanf"
+    },
+    "atanf@LIBC": {
+      "library": "libm.so",
+      "implementation": "atanf"
+    },
+    "fmod@LIBC": {
+      "library": "libm.so",
+      "implementation": "fmod"
+    },
+    "getenv@LIBC": {
+      "library": "libc.so",
+      "implementation": "getenv"
+    },
+    "strncmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strncmp"
+    },
+    "connect@LIBC": {
+      "library": "libc.so",
+      "implementation": "offAddr"
+    },
+    "strchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "strchr"
+    },
+    "fmodf@LIBC": {
+      "library": "libm.so",
+      "implementation": "fmodf"
+    },
+    "strrchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "strrchr"
+    },
+    "modf@LIBC": {
+      "library": "libm.so",
+      "implementation": "modf"
+    },
+    "eglQueryString": {
+      "library": "libEGL.so",
+      "implementation": "eglQueryString"
+    },
+    "ANativeWindow_getWidth": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_getWidth"
+    },
+    "ANativeWindow_getHeight": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_getHeight"
+    },
+    "eglQuerySurface": {
+      "library": "libEGL.so",
+      "implementation": "eglQuerySurface"
+    },
+    "eglSurfaceAttrib": {
+      "library": "libEGL.so",
+      "implementation": "eglSurfaceAttrib"
+    },
+    "eglGetConfigAttrib": {
+      "library": "libEGL.so",
+      "implementation": "eglGetConfigAttrib"
+    },
+    "eglGetError": {
+      "library": "libEGL.so",
+      "implementation": "eglGetError"
+    },
+    "ANativeWindow_setBuffersGeometry": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_setBuffersGeometry"
+    },
+    "eglSwapBuffers": {
+      "library": "libEGL.so",
+      "implementation": "eglSwapBuffers"
+    },
+    "inflateInit2_": {
+      "library": "libz.so",
+      "implementation": "inflateInit2_"
+    },
+    "inflateEnd": {
+      "library": "libz.so",
+      "implementation": "inflateEnd"
+    },
+    "__errno@LIBC": {
+      "library": "libc.so",
+      "implementation": "portErrno"
+    },
+    "inflate": {
+      "library": "libz.so",
+      "implementation": "inflate"
+    },
+    "sigemptyset@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSigEmpty"
+    },
+    "sigaction@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAction"
+    },
+    "__android_log_print": {
+      "library": "liblog.so",
+      "implementation": "guestLogPrint"
+    },
+    "close@LIBC": {
+      "library": "libc.so",
+      "implementation": "close"
+    },
+    "ANativeWindow_release": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_release"
+    },
+    "ANativeWindow_acquire": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_acquire"
+    },
+    "sigaltstack@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSignalStack"
+    },
+    "__android_log_write": {
+      "library": "liblog.so",
+      "implementation": "guestLogWrite"
+    },
+    "eglMakeCurrent": {
+      "library": "libEGL.so",
+      "implementation": "eglMakeCurrent"
+    },
+    "__system_property_get@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpGet"
+    },
+    "dladdr@LIBC": {
+      "library": "libdl.so",
+      "implementation": "portDlAddr"
+    },
+    "AChoreographer_getInstance": {
+      "library": "libandroid.so",
+      "implementation": "AChoreographer_getInstance"
+    },
+    "AChoreographer_postFrameCallback64": {
+      "library": "libandroid.so",
+      "implementation": "AChoreographer_postFrameCallback64"
+    },
+    "AChoreographer_postFrameCallback": {
+      "library": "libandroid.so",
+      "implementation": "AChoreographer_postFrameCallback64"
+    },
+    "ALooper_removeFd": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_removeFd"
+    },
+    "ALooper_prepare": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_prepare"
+    },
+    "ALooper_pollOnce": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_pollOnce"
+    },
+    "ALooper_acquire": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_acquire"
+    },
+    "ALooper_release": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_release"
+    },
+    "ALooper_wake": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_wake"
+    },
+    "ALooper_addFd": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_addFd"
+    },
+    "ALooper_forThread": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_forThread"
+    },
+    "ASensorManager_getInstance": {
+      "library": "libandroid.so",
+      "implementation": "ASensorManager_getInstance"
+    },
+    "ASensorManager_createEventQueue": {
+      "library": "libandroid.so",
+      "implementation": "ASensorManager_createEventQueue"
+    },
+    "ASensorManager_getSensorList": {
+      "library": "libandroid.so",
+      "implementation": "ASensorManager_getSensorList"
+    },
+    "ASensorEventQueue_hasEvents": {
+      "library": "libandroid.so",
+      "implementation": "ASensorEventQueue_hasEvents"
+    },
+    "ASensorEventQueue_getEvents": {
+      "library": "libandroid.so",
+      "implementation": "ASensorEventQueue_getEvents"
+    },
+    "ASensorManager_getDefaultSensor": {
+      "library": "libandroid.so",
+      "implementation": "ASensorManager_getDefaultSensor"
+    },
+    "ASensorEventQueue_enableSensor": {
+      "library": "libandroid.so",
+      "implementation": "ASensorEventQueue_enableSensor"
+    },
+    "ASensorManager_destroyEventQueue": {
+      "library": "libandroid.so",
+      "implementation": "ASensorManager_destroyEventQueue"
+    },
+    "ASensorEventQueue_disableSensor": {
+      "library": "libandroid.so",
+      "implementation": "ASensorEventQueue_disableSensor"
+    },
+    "ASensor_getType": {
+      "library": "libandroid.so",
+      "implementation": "ASensor_getType"
+    },
+    "ASensor_getResolution": {
+      "library": "libandroid.so",
+      "implementation": "ASensor_getResolution"
+    },
+    "ASensor_getMinDelay": {
+      "library": "libandroid.so",
+      "implementation": "ASensor_getMinDelay"
+    },
+    "ASensor_getName": {
+      "library": "libandroid.so",
+      "implementation": "ASensor_getName"
+    },
+    "ASensor_getVendor": {
+      "library": "libandroid.so",
+      "implementation": "ASensor_getVendor"
+    },
+    "ASensorEventQueue_setEventRate": {
+      "library": "libandroid.so",
+      "implementation": "ASensorEventQueue_setEventRate"
+    },
+    "ANativeWindow_fromSurface": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_fromSurface"
+    },
+    "dlsym@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlSym"
+    },
+    "socket@LIBC": {
+      "library": "libc.so",
+      "implementation": "offSocket"
+    },
+    "__FD_SET_chk@LIBC": {
+      "library": "libc.so",
+      "implementation": "portFdSet"
+    },
+    "__android_log_vprint": {
+      "library": "liblog.so",
+      "implementation": "guestLogVprint"
+    },
+    "eglChooseConfig": {
+      "library": "libEGL.so",
+      "implementation": "eglChooseConfig"
+    },
+    "eglCreateContext": {
+      "library": "libEGL.so",
+      "implementation": "eglCreateContext"
+    },
+    "eglGetDisplay": {
+      "library": "libEGL.so",
+      "implementation": "eglGetDisplay"
+    },
+    "eglInitialize": {
+      "library": "libEGL.so",
+      "implementation": "eglInitialize"
+    },
+    "eglDestroyContext": {
+      "library": "libEGL.so",
+      "implementation": "eglDestroyContext"
+    },
+    "eglCreatePbufferSurface": {
+      "library": "libEGL.so",
+      "implementation": "eglCreatePbufferSurface"
+    },
+    "eglCreateWindowSurface": {
+      "library": "libEGL.so",
+      "implementation": "eglCreateWindowSurface"
+    },
+    "eglTerminate": {
+      "library": "libEGL.so",
+      "implementation": "eglTerminate"
+    },
+    "eglSwapInterval": {
+      "library": "libEGL.so",
+      "implementation": "eglSwapInterval"
+    },
+    "eglDestroySurface": {
+      "library": "libEGL.so",
+      "implementation": "eglDestroySurface"
+    },
+    "eglGetCurrentSurface": {
+      "library": "libEGL.so",
+      "implementation": "eglGetCurrentSurface"
+    },
+    "eglGetCurrentContext": {
+      "library": "libEGL.so",
+      "implementation": "eglGetCurrentContext"
+    },
+    "dlopen@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlOpen"
+    },
+    "dlerror@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlError"
+    },
+    "dlclose@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlClose"
+    },
+    "recv@LIBC": {
+      "library": "libc.so",
+      "implementation": "offRecv"
+    },
+    "modff@LIBC": {
+      "library": "libm.so",
+      "implementation": "modff"
+    },
+    "cos@LIBC": {
+      "library": "libm.so",
+      "implementation": "cos"
+    },
+    "pow@LIBC": {
+      "library": "libm.so",
+      "implementation": "pow"
+    },
+    "exp2@LIBC": {
+      "library": "libm.so",
+      "implementation": "exp2"
+    },
+    "log10f@LIBC": {
+      "library": "libm.so",
+      "implementation": "log10f"
+    },
+    "memchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "memchr"
+    },
+    "tanhf@LIBC": {
+      "library": "libm.so",
+      "implementation": "tanhf"
+    },
+    "log@LIBC": {
+      "library": "libm.so",
+      "implementation": "log"
+    },
+    "__system_property_find@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpFind"
+    },
+    "asinf@LIBC": {
+      "library": "libm.so",
+      "implementation": "asinf"
+    },
+    "remainderf@LIBC": {
+      "library": "libm.so",
+      "implementation": "remainderf"
+    },
+    "exp2f@LIBC": {
+      "library": "libm.so",
+      "implementation": "exp2f"
+    },
+    "exp@LIBC": {
+      "library": "libm.so",
+      "implementation": "exp"
+    },
+    "cbrtf@LIBC": {
+      "library": "libm.so",
+      "implementation": "cbrtf"
+    },
+    "eglGetProcAddress": {
+      "library": "libEGL.so",
+      "implementation": "eglGetProcAddress"
+    },
+    "sin@LIBC": {
+      "library": "libm.so",
+      "implementation": "sin"
+    },
+    "__system_property_read@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpRead"
+    },
+    "setbuf@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_setbuf"
+    },
+    "__gnu_strerror_r@LIBC": {
+      "library": "libc.so",
+      "implementation": "portErrString"
+    },
+    "sqrtf@LIBC": {
+      "library": "libm.so",
+      "implementation": "sqrtf"
+    },
+    "ldexpf@LIBC": {
+      "library": "libm.so",
+      "implementation": "ldexpf"
+    },
+    "__FD_ISSET_chk@LIBC": {
+      "library": "libc.so",
+      "implementation": "portFdIsset"
+    },
+    "__ctype_get_mb_cur_max@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestMbMax"
+    },
+    "__assert2@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAssert"
+    },
+    "dl_iterate_phdr@LIBC": {
+      "library": "libdl.so",
+      "implementation": "portIteratePhdr"
+    },
+    "pthread_setspecific": {
+      "library": "libc.so",
+      "implementation": "guestSetSpecific"
+    },
+    "pthread_getspecific": {
+      "library": "libc.so",
+      "implementation": "guestGetSpecific"
+    },
+    "memcpy": {
+      "library": "libc.so",
+      "implementation": "memcpy"
+    },
+    "memmove": {
+      "library": "libc.so",
+      "implementation": "memmove"
+    },
+    "memcmp": {
+      "library": "libc.so",
+      "implementation": "memcmp"
+    },
+    "snprintf": {
+      "library": "libc.so",
+      "implementation": "snprintf"
+    },
+    "ldexp": {
+      "library": "libm.so",
+      "implementation": "ldexp"
+    },
+    "sprintf": {
+      "library": "libc.so",
+      "implementation": "sprintf"
+    },
+    "puts": {
+      "library": "libc.so",
+      "implementation": "puts"
+    },
+    "qsort": {
+      "library": "libc.so",
+      "implementation": "qsort"
+    },
+    "sscanf": {
+      "library": "libc.so",
+      "implementation": "sscanf"
+    },
+    "strncpy": {
+      "library": "libc.so",
+      "implementation": "strncpy"
+    },
+    "printf": {
+      "library": "libc.so",
+      "implementation": "printf"
+    },
+    "getpid": {
+      "library": "libc.so",
+      "implementation": "portProcId"
+    },
+    "vsnprintf": {
+      "library": "libc.so",
+      "implementation": "vsnprintf"
+    },
+    "time": {
+      "library": "libc.so",
+      "implementation": "time"
+    },
+    "inet_addr": {
+      "library": "libc.so",
+      "implementation": "inet_addr"
+    },
+    "bind": {
+      "library": "libc.so",
+      "implementation": "offAddr"
+    },
+    "send": {
+      "library": "libc.so",
+      "implementation": "offSend"
+    },
+    "listen": {
+      "library": "libc.so",
+      "implementation": "offListen"
+    },
+    "getsockname": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "accept": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "shutdown": {
+      "library": "libc.so",
+      "implementation": "offListen"
+    },
+    "strnlen": {
+      "library": "libc.so",
+      "implementation": "strnlen"
+    },
+    "strstr": {
+      "library": "libc.so",
+      "implementation": "strstr"
+    },
+    "wmemchr": {
+      "library": "libc.so",
+      "implementation": "wmemchr"
+    },
+    "strtol": {
+      "library": "libc.so",
+      "implementation": "strtol"
+    },
+    "gettimeofday": {
+      "library": "libc.so",
+      "implementation": "guestTimeval"
+    },
+    "gmtime": {
+      "library": "libc.so",
+      "implementation": "guestGmtime"
+    },
+    "exit": {
+      "library": "libc.so",
+      "implementation": "exit"
+    },
+    "fopen": {
+      "library": "libc.so",
+      "implementation": "fopen"
+    },
+    "raise": {
+      "library": "libc.so",
+      "implementation": "portRaise"
+    },
+    "strcasecmp": {
+      "library": "libc.so",
+      "implementation": "strcasecmp"
+    },
+    "strerror": {
+      "library": "libc.so",
+      "implementation": "strerror"
+    },
+    "open": {
+      "library": "libc.so",
+      "implementation": "gfOpen"
+    },
+    "read": {
+      "library": "libc.so",
+      "implementation": "read"
+    },
+    "lseek64": {
+      "library": "libc.so",
+      "implementation": "lseek"
+    },
+    "fscanf": {
+      "library": "libc.so",
+      "implementation": "stream_fscanf"
+    },
+    "fclose": {
+      "library": "libc.so",
+      "implementation": "stream_fclose"
+    },
+    "pthread_attr_init": {
+      "library": "libc.so",
+      "implementation": "portAttrInit"
+    },
+    "pthread_attr_setstacksize": {
+      "library": "libc.so",
+      "implementation": "portAttrStack"
+    },
+    "pthread_create": {
+      "library": "libc.so",
+      "implementation": "portCreate"
+    },
+    "pthread_mutex_lock": {
+      "library": "libc.so",
+      "implementation": "gmLock"
+    },
+    "pthread_cond_wait": {
+      "library": "libc.so",
+      "implementation": "gcWait"
+    },
+    "pthread_mutex_unlock": {
+      "library": "libc.so",
+      "implementation": "gmUnlock"
+    },
+    "syscall": {
+      "library": "libc.so",
+      "implementation": "portSyscall"
+    },
+    "pthread_mutex_destroy": {
+      "library": "libc.so",
+      "implementation": "gmDestroy"
+    },
+    "pthread_cond_destroy": {
+      "library": "libc.so",
+      "implementation": "gcDestroy"
+    },
+    "pthread_mutexattr_init": {
+      "library": "libc.so",
+      "implementation": "gmAttrInit"
+    },
+    "pthread_mutexattr_settype": {
+      "library": "libc.so",
+      "implementation": "gmAttrSet"
+    },
+    "pthread_mutex_init": {
+      "library": "libc.so",
+      "implementation": "gmInit"
+    },
+    "pthread_mutexattr_destroy": {
+      "library": "libc.so",
+      "implementation": "gAttrDestroy"
+    },
+    "pthread_condattr_init": {
+      "library": "libc.so",
+      "implementation": "gmAttrInit"
+    },
+    "pthread_condattr_setclock": {
+      "library": "libc.so",
+      "implementation": "gcAttrSet"
+    },
+    "pthread_cond_init": {
+      "library": "libc.so",
+      "implementation": "gcInit"
+    },
+    "pthread_condattr_destroy": {
+      "library": "libc.so",
+      "implementation": "gAttrDestroy"
+    },
+    "getpriority": {
+      "library": "libc.so",
+      "implementation": "portPriority"
+    },
+    "gettid": {
+      "library": "libc.so",
+      "implementation": "portThreadId"
+    },
+    "pthread_cond_signal": {
+      "library": "libc.so",
+      "implementation": "gcSignal"
+    },
+    "pthread_exit": {
+      "library": "libc.so",
+      "implementation": "pthread_exit"
+    },
+    "pthread_join": {
+      "library": "libc.so",
+      "implementation": "pthread_join"
+    },
+    "pthread_self": {
+      "library": "libc.so",
+      "implementation": "guestThreadSelf"
+    },
+    "sched_yield": {
+      "library": "libc.so",
+      "implementation": "sched_yield"
+    },
+    "prctl": {
+      "library": "libc.so",
+      "implementation": "portPrctl"
+    },
+    "pthread_cond_broadcast": {
+      "library": "libc.so",
+      "implementation": "gcBroadcast"
+    },
+    "clock_gettime": {
+      "library": "libc.so",
+      "implementation": "guestClockTime"
+    },
+    "pthread_cond_timedwait": {
+      "library": "libc.so",
+      "implementation": "gcTimed"
+    },
+    "stat64": {
+      "library": "libc.so",
+      "implementation": "gfStat"
+    },
+    "mmap64": {
+      "library": "libc.so",
+      "implementation": "portMmap"
+    },
+    "munmap": {
+      "library": "libc.so",
+      "implementation": "portMunmap"
+    },
+    "write": {
+      "library": "libc.so",
+      "implementation": "write"
+    },
+    "pthread_once": {
+      "library": "libc.so",
+      "implementation": "bionicOnce"
+    },
+    "pipe": {
+      "library": "libc.so",
+      "implementation": "portPipe"
+    },
+    "atoi": {
+      "library": "libc.so",
+      "implementation": "atoi"
+    },
+    "freeaddrinfo": {
+      "library": "libc.so",
+      "implementation": "offFree"
+    },
+    "getaddrinfo": {
+      "library": "libc.so",
+      "implementation": "offResolve"
+    },
+    "ioctl": {
+      "library": "libc.so",
+      "implementation": "portIoctl"
+    },
+    "select": {
+      "library": "libc.so",
+      "implementation": "portSelect"
+    },
+    "getsockopt": {
+      "library": "libc.so",
+      "implementation": "offGetOpt"
+    },
+    "strtoul": {
+      "library": "libc.so",
+      "implementation": "strtoul"
+    },
+    "nanosleep": {
+      "library": "libc.so",
+      "implementation": "nanosleep"
+    },
+    "getpagesize": {
+      "library": "libc.so",
+      "implementation": "guestPageSize"
+    },
+    "fseeko64": {
+      "library": "libc.so",
+      "implementation": "stream_fseeko"
+    },
+    "fgetc": {
+      "library": "libc.so",
+      "implementation": "stream_fgetc"
+    },
+    "ftello64": {
+      "library": "libc.so",
+      "implementation": "stream_ftello"
+    },
+    "ferror": {
+      "library": "libc.so",
+      "implementation": "stream_ferror"
+    },
+    "vfprintf": {
+      "library": "libc.so",
+      "implementation": "stream_vfprintf"
+    },
+    "fputc": {
+      "library": "libc.so",
+      "implementation": "stream_fputc"
+    },
+    "setsockopt": {
+      "library": "libc.so",
+      "implementation": "offSetOpt"
+    },
+    "fcntl": {
+      "library": "libc.so",
+      "implementation": "portFcntl"
+    },
+    "getuid": {
+      "library": "libc.so",
+      "implementation": "portUid"
+    },
+    "getpwuid": {
+      "library": "libc.so",
+      "implementation": "portGetPw"
+    },
+    "lstat": {
+      "library": "libc.so",
+      "implementation": "gfLstat"
+    },
+    "truncate": {
+      "library": "libc.so",
+      "implementation": "truncate"
+    },
+    "chmod": {
+      "library": "libc.so",
+      "implementation": "chmod"
+    },
+    "mkdir": {
+      "library": "libc.so",
+      "implementation": "mkdir"
+    },
+    "symlink": {
+      "library": "libc.so",
+      "implementation": "symlink"
+    },
+    "unlink": {
+      "library": "libc.so",
+      "implementation": "unlink"
+    },
+    "rmdir": {
+      "library": "libc.so",
+      "implementation": "rmdir"
+    },
+    "realpath": {
+      "library": "libc.so",
+      "implementation": "realpath"
+    },
+    "access": {
+      "library": "libc.so",
+      "implementation": "access"
+    },
+    "flock": {
+      "library": "libc.so",
+      "implementation": "portFlock"
+    },
+    "rename": {
+      "library": "libc.so",
+      "implementation": "rename"
+    },
+    "opendir": {
+      "library": "libc.so",
+      "implementation": "opendir"
+    },
+    "readdir": {
+      "library": "libc.so",
+      "implementation": "portReadDir"
+    },
+    "closedir": {
+      "library": "libc.so",
+      "implementation": "closedir"
+    },
+    "statfs64": {
+      "library": "libc.so",
+      "implementation": "portStatfs"
+    },
+    "utime": {
+      "library": "libc.so",
+      "implementation": "utime"
+    },
+    "fseeko": {
+      "library": "libc.so",
+      "implementation": "stream_fseeko"
+    },
+    "ftell": {
+      "library": "libc.so",
+      "implementation": "stream_ftell"
+    },
+    "inet_pton": {
+      "library": "libc.so",
+      "implementation": "guestInetPton"
+    },
+    "if_nametoindex": {
+      "library": "libc.so",
+      "implementation": "offInterface"
+    },
+    "fileno": {
+      "library": "libc.so",
+      "implementation": "stream_fileno"
+    },
+    "fputs": {
+      "library": "libc.so",
+      "implementation": "stream_fputs"
+    },
+    "fstat64": {
+      "library": "libc.so",
+      "implementation": "gfFstat"
+    },
+    "fdopen": {
+      "library": "libc.so",
+      "implementation": "fdopen"
+    },
+    "geteuid": {
+      "library": "libc.so",
+      "implementation": "portUid"
+    },
+    "strcspn": {
+      "library": "libc.so",
+      "implementation": "strcspn"
+    },
+    "feof": {
+      "library": "libc.so",
+      "implementation": "stream_feof"
+    },
+    "fgets": {
+      "library": "libc.so",
+      "implementation": "stream_fgets"
+    },
+    "bsearch": {
+      "library": "libc.so",
+      "implementation": "bsearch"
+    },
+    "inet_ntop": {
+      "library": "libc.so",
+      "implementation": "guestInetNtop"
+    },
+    "poll": {
+      "library": "libc.so",
+      "implementation": "portPoll"
+    },
+    "fflush": {
+      "library": "libc.so",
+      "implementation": "stream_fflush"
+    },
+    "gmtime_r": {
+      "library": "libc.so",
+      "implementation": "guestGmtimeR"
+    },
+    "memrchr": {
+      "library": "libc.so",
+      "implementation": "guestMemrchr"
+    },
+    "getpeername": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "strerror_r": {
+      "library": "libc.so",
+      "implementation": "portStrerrorR"
+    },
+    "fnmatch": {
+      "library": "libc.so",
+      "implementation": "portFnmatch"
+    },
+    "basename": {
+      "library": "libc.so",
+      "implementation": "portBasename"
+    },
+    "strspn": {
+      "library": "libc.so",
+      "implementation": "strspn"
+    },
+    "fprintf": {
+      "library": "libc.so",
+      "implementation": "stream_fprintf"
+    },
+    "strftime": {
+      "library": "libc.so",
+      "implementation": "portStrftime"
+    },
+    "getpwuid_r": {
+      "library": "libc.so",
+      "implementation": "portGetPwR"
+    },
+    "localtime": {
+      "library": "libc.so",
+      "implementation": "portLocaltime"
+    },
+    "mktime": {
+      "library": "libc.so",
+      "implementation": "portMktime"
+    },
+    "difftime": {
+      "library": "libc.so",
+      "implementation": "difftime"
+    },
+    "remove": {
+      "library": "libc.so",
+      "implementation": "remove"
+    },
+    "strcat": {
+      "library": "libc.so",
+      "implementation": "strcat"
+    },
+    "strtod": {
+      "library": "libc.so",
+      "implementation": "strtod"
+    },
+    "localtime_r": {
+      "library": "libc.so",
+      "implementation": "portLocaltimeR"
+    },
+    "setlocale": {
+      "library": "libc.so",
+      "implementation": "portSetLocale"
+    },
+    "strncat": {
+      "library": "libc.so",
+      "implementation": "strncat"
+    },
+    "vprintf": {
+      "library": "libc.so",
+      "implementation": "vprintf"
+    },
+    "clearerr": {
+      "library": "libc.so",
+      "implementation": "stream_clearerr"
+    },
+    "clock": {
+      "library": "libc.so",
+      "implementation": "clock"
+    },
+    "pthread_key_create": {
+      "library": "libc.so",
+      "implementation": "guestKeyCreate"
+    },
+    "pthread_key_delete": {
+      "library": "libc.so",
+      "implementation": "guestKeyDelete"
+    },
+    "usleep": {
+      "library": "libc.so",
+      "implementation": "usleep"
+    },
+    "pthread_mutex_trylock": {
+      "library": "libc.so",
+      "implementation": "gmTry"
+    },
+    "sem_init": {
+      "library": "libc.so",
+      "implementation": "gsInit"
+    },
+    "sem_destroy": {
+      "library": "libc.so",
+      "implementation": "gsDestroy"
+    },
+    "sem_wait": {
+      "library": "libc.so",
+      "implementation": "gsWait"
+    },
+    "sem_post": {
+      "library": "libc.so",
+      "implementation": "gsPost"
+    },
+    "strtoull": {
+      "library": "libc.so",
+      "implementation": "strtoull"
+    },
+    "pthread_rwlock_init": {
+      "library": "libc.so",
+      "implementation": "guestRwInit"
+    },
+    "pthread_rwlock_rdlock": {
+      "library": "libc.so",
+      "implementation": "guestRwRead"
+    },
+    "pthread_rwlock_unlock": {
+      "library": "libc.so",
+      "implementation": "guestRwUnlock"
+    },
+    "pthread_rwlock_wrlock": {
+      "library": "libc.so",
+      "implementation": "guestRwWrite"
+    },
+    "process_vm_readv": {
+      "library": "libc.so",
+      "implementation": "portProcessRead"
+    },
+    "ptrace": {
+      "library": "libc.so",
+      "implementation": "portTrace"
+    },
+    "dup": {
+      "library": "libc.so",
+      "implementation": "dup"
+    },
+    "sysconf": {
+      "library": "libc.so",
+      "implementation": "portSysconf"
+    },
+    "getauxval": {
+      "library": "libc.so",
+      "implementation": "portAux"
+    },
+    "pthread_attr_destroy": {
+      "library": "libc.so",
+      "implementation": "portAttrDestroy"
+    },
+    "posix_memalign": {
+      "library": "libc.so",
+      "implementation": "guestAlignedAlloc"
+    },
+    "madvise": {
+      "library": "libc.so",
+      "implementation": "portAdvise"
+    },
+    "mprotect": {
+      "library": "libc.so",
+      "implementation": "portProtect"
+    },
+    "pthread_attr_setdetachstate": {
+      "library": "libc.so",
+      "implementation": "portAttrDetach"
+    },
+    "setpriority": {
+      "library": "libc.so",
+      "implementation": "portSetPriority"
+    },
+    "gethostbyname": {
+      "library": "libc.so",
+      "implementation": "offHost"
+    },
+    "isspace": {
+      "library": "libc.so",
+      "implementation": "isspace"
+    },
+    "gethostbyaddr": {
+      "library": "libc.so",
+      "implementation": "offHostAddr"
+    },
+    "pthread_equal": {
+      "library": "libc.so",
+      "implementation": "guestThreadEqual"
+    },
+    "wcslen": {
+      "library": "libc.so",
+      "implementation": "wcslen"
+    },
+    "strtof": {
+      "library": "libc.so",
+      "implementation": "strtof"
+    },
+    "vasprintf": {
+      "library": "libc.so",
+      "implementation": "vasprintf"
+    },
+    "android_set_abort_message": {
+      "library": "libc.so",
+      "implementation": "portAbortMessage"
+    },
+    "openlog": {
+      "library": "libc.so",
+      "implementation": "portOpenLog"
+    },
+    "syslog": {
+      "library": "libc.so",
+      "implementation": "portSyslog"
+    },
+    "closelog": {
+      "library": "libc.so",
+      "implementation": "portCloseLog"
+    },
+    "newlocale": {
+      "library": "libc.so",
+      "implementation": "portNewLocale"
+    },
+    "uselocale": {
+      "library": "libc.so",
+      "implementation": "uselocale"
+    },
+    "vsscanf": {
+      "library": "libc.so",
+      "implementation": "vsscanf"
+    },
+    "strftime_l": {
+      "library": "libc.so",
+      "implementation": "portStrftimeL"
+    },
+    "mbsrtowcs": {
+      "library": "libc.so",
+      "implementation": "guReadS"
+    },
+    "freelocale": {
+      "library": "libc.so",
+      "implementation": "freelocale"
+    },
+    "iswlower_l": {
+      "library": "libc.so",
+      "implementation": "iswlower_l"
+    },
+    "wcsnrtombs": {
+      "library": "libc.so",
+      "implementation": "guWriteN"
+    },
+    "wcrtomb": {
+      "library": "libc.so",
+      "implementation": "guWrite"
+    },
+    "mbsnrtowcs": {
+      "library": "libc.so",
+      "implementation": "guReadN"
+    },
+    "mbrtowc": {
+      "library": "libc.so",
+      "implementation": "guRead"
+    },
+    "mbtowc": {
+      "library": "libc.so",
+      "implementation": "guLegacy"
+    },
+    "mbrlen": {
+      "library": "libc.so",
+      "implementation": "guLen"
+    },
+    "strtoll_l": {
+      "library": "libc.so",
+      "implementation": "strtoll_l"
+    },
+    "strtoull_l": {
+      "library": "libc.so",
+      "implementation": "strtoull_l"
+    },
+    "strtold_l": {
+      "library": "libc.so",
+      "implementation": "strtold_l"
+    }
+  },
+  "libil2cpp.so": {
+    "free@LIBC": {
+      "library": "libc.so",
+      "implementation": "free"
+    },
+    "malloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "malloc"
+    },
+    "stderr@LIBC": {
+      "library": "libc.so",
+      "implementation": "guest_stderr"
+    },
+    "calloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "calloc"
+    },
+    "realloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "realloc"
+    },
+    "__sF@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStandardFiles"
+    },
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "__register_atfork@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAtfork"
+    },
+    "__stack_chk_fail@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStackFail"
+    },
+    "sinf@LIBC": {
+      "library": "libm.so",
+      "implementation": "sinf"
+    },
+    "acos@LIBC": {
+      "library": "libm.so",
+      "implementation": "acos"
+    },
+    "sincosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "guestSincosf"
+    },
+    "modf@LIBC": {
+      "library": "libm.so",
+      "implementation": "modf"
+    },
+    "powf@LIBC": {
+      "library": "libm.so",
+      "implementation": "powf"
+    },
+    "log10@LIBC": {
+      "library": "libm.so",
+      "implementation": "log10"
+    },
+    "expf@LIBC": {
+      "library": "libm.so",
+      "implementation": "expf"
+    },
+    "ldexpf@LIBC": {
+      "library": "libm.so",
+      "implementation": "ldexpf"
+    },
+    "tanf@LIBC": {
+      "library": "libm.so",
+      "implementation": "tanf"
+    },
+    "exp2f@LIBC": {
+      "library": "libm.so",
+      "implementation": "exp2f"
+    },
+    "acosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "acosf"
+    },
+    "fmodf@LIBC": {
+      "library": "libm.so",
+      "implementation": "fmodf"
+    },
+    "atan2f@LIBC": {
+      "library": "libm.so",
+      "implementation": "atan2f"
+    },
+    "sin@LIBC": {
+      "library": "libm.so",
+      "implementation": "sin"
+    },
+    "cos@LIBC": {
+      "library": "libm.so",
+      "implementation": "cos"
+    },
+    "asin@LIBC": {
+      "library": "libm.so",
+      "implementation": "asin"
+    },
+    "cosf@LIBC": {
+      "library": "libm.so",
+      "implementation": "cosf"
+    },
+    "atanf@LIBC": {
+      "library": "libm.so",
+      "implementation": "atanf"
+    },
+    "log10f@LIBC": {
+      "library": "libm.so",
+      "implementation": "log10f"
+    },
+    "log@LIBC": {
+      "library": "libm.so",
+      "implementation": "log"
+    },
+    "atan@LIBC": {
+      "library": "libm.so",
+      "implementation": "atan"
+    },
+    "atan2@LIBC": {
+      "library": "libm.so",
+      "implementation": "atan2"
+    },
+    "cosh@LIBC": {
+      "library": "libm.so",
+      "implementation": "cosh"
+    },
+    "exp@LIBC": {
+      "library": "libm.so",
+      "implementation": "exp"
+    },
+    "sinh@LIBC": {
+      "library": "libm.so",
+      "implementation": "sinh"
+    },
+    "tan@LIBC": {
+      "library": "libm.so",
+      "implementation": "tan"
+    },
+    "tanh@LIBC": {
+      "library": "libm.so",
+      "implementation": "tanh"
+    },
+    "fmod@LIBC": {
+      "library": "libm.so",
+      "implementation": "fmod"
+    },
+    "sincos@LIBC": {
+      "library": "libm.so",
+      "implementation": "guestSincos"
+    },
+    "logf@LIBC": {
+      "library": "libm.so",
+      "implementation": "logf"
+    },
+    "strcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcmp"
+    },
+    "memcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcmp"
+    },
+    "strchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "strchr"
+    },
+    "strlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "strlen"
+    },
+    "strrchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "strrchr"
+    },
+    "memchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "memchr"
+    },
+    "strcpy@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcpy"
+    },
+    "strncmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strncmp"
+    },
+    "hypot@LIBC": {
+      "library": "libm.so",
+      "implementation": "hypot"
+    },
+    "pow@LIBC": {
+      "library": "libm.so",
+      "implementation": "pow"
+    },
+    "logb@LIBC": {
+      "library": "libm.so",
+      "implementation": "logb"
+    },
+    "scalbn@LIBC": {
+      "library": "libm.so",
+      "implementation": "scalbn"
+    },
+    "__gnu_strerror_r@LIBC": {
+      "library": "libc.so",
+      "implementation": "portErrString"
+    },
+    "__errno@LIBC": {
+      "library": "libc.so",
+      "implementation": "portErrno"
+    },
+    "srand48@LIBC": {
+      "library": "libc.so",
+      "implementation": "srand48"
+    },
+    "close@LIBC": {
+      "library": "libc.so",
+      "implementation": "close"
+    },
+    "utimes@LIBC": {
+      "library": "libc.so",
+      "implementation": "utimes"
+    },
+    "pthread_key_create@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestKeyCreate"
+    },
+    "__android_log_print": {
+      "library": "liblog.so",
+      "implementation": "guestLogPrint"
+    },
+    "pthread_once@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicOnce"
+    },
+    "dl_iterate_phdr@LIBC": {
+      "library": "libdl.so",
+      "implementation": "portIteratePhdr"
+    },
+    "getenv@LIBC": {
+      "library": "libc.so",
+      "implementation": "getenv"
+    },
+    "socket@LIBC": {
+      "library": "libc.so",
+      "implementation": "offSocket"
+    },
+    "connect@LIBC": {
+      "library": "libc.so",
+      "implementation": "offAddr"
+    },
+    "__FD_SET_chk@LIBC": {
+      "library": "libc.so",
+      "implementation": "portFdSet"
+    },
+    "sigemptyset@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSigEmpty"
+    },
+    "sigaction@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAction"
+    },
+    "dladdr@LIBC": {
+      "library": "libdl.so",
+      "implementation": "portDlAddr"
+    },
+    "log2@LIBC": {
+      "library": "libm.so",
+      "implementation": "log2"
+    },
+    "setjmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "setjmp"
+    },
+    "strtoul@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoul"
+    },
+    "signal@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxSignal"
+    },
+    "dlopen@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlOpen"
+    },
+    "sigdelset@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSigDel"
+    },
+    "sigaddset@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSigAdd"
+    },
+    "sigsuspend@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxSigSuspend"
+    },
+    "sigfillset@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSigFill"
+    },
+    "dlerror@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlError"
+    },
+    "dlsym@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlSym"
+    },
+    "dlclose@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlClose"
+    },
+    "fopen@LIBC": {
+      "library": "libc.so",
+      "implementation": "fopen"
+    },
+    "fseek@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fseek"
+    },
+    "iswlower_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswlower_l"
+    },
+    "iswprint_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswprint_l"
+    },
+    "__ctype_get_mb_cur_max@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestMbMax"
+    },
+    "__assert2@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAssert"
+    },
+    "__system_property_get@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpGet"
+    },
+    "memmove": {
+      "library": "libc.so",
+      "implementation": "memmove"
+    },
+    "memcpy": {
+      "library": "libc.so",
+      "implementation": "memcpy"
+    },
+    "memset": {
+      "library": "libc.so",
+      "implementation": "memset"
+    },
+    "abort": {
+      "library": "libc.so",
+      "implementation": "abort"
+    },
+    "exit": {
+      "library": "libc.so",
+      "implementation": "exit"
+    },
+    "fprintf": {
+      "library": "libc.so",
+      "implementation": "stream_fprintf"
+    },
+    "snprintf": {
+      "library": "libc.so",
+      "implementation": "snprintf"
+    },
+    "bsearch": {
+      "library": "libc.so",
+      "implementation": "bsearch"
+    },
+    "towlower": {
+      "library": "libc.so",
+      "implementation": "towlower"
+    },
+    "strncpy": {
+      "library": "libc.so",
+      "implementation": "strncpy"
+    },
+    "setlocale": {
+      "library": "libc.so",
+      "implementation": "portSetLocale"
+    },
+    "pipe": {
+      "library": "libc.so",
+      "implementation": "portPipe"
+    },
+    "fcntl": {
+      "library": "libc.so",
+      "implementation": "portFcntl"
+    },
+    "write": {
+      "library": "libc.so",
+      "implementation": "write"
+    },
+    "read": {
+      "library": "libc.so",
+      "implementation": "read"
+    },
+    "stat64": {
+      "library": "libc.so",
+      "implementation": "gfStat"
+    },
+    "lstat": {
+      "library": "libc.so",
+      "implementation": "gfLstat"
+    },
+    "unlink": {
+      "library": "libc.so",
+      "implementation": "unlink"
+    },
+    "readdir": {
+      "library": "libc.so",
+      "implementation": "portReadDir"
+    },
+    "closedir": {
+      "library": "libc.so",
+      "implementation": "closedir"
+    },
+    "opendir": {
+      "library": "libc.so",
+      "implementation": "opendir"
+    },
+    "strdup": {
+      "library": "libc.so",
+      "implementation": "strdup"
+    },
+    "qsort": {
+      "library": "libc.so",
+      "implementation": "qsort"
+    },
+    "mkdir": {
+      "library": "libc.so",
+      "implementation": "mkdir"
+    },
+    "chmod": {
+      "library": "libc.so",
+      "implementation": "chmod"
+    },
+    "link": {
+      "library": "libc.so",
+      "implementation": "link"
+    },
+    "symlink": {
+      "library": "libc.so",
+      "implementation": "symlink"
+    },
+    "readlink": {
+      "library": "libc.so",
+      "implementation": "readlink"
+    },
+    "rename": {
+      "library": "libc.so",
+      "implementation": "rename"
+    },
+    "rmdir": {
+      "library": "libc.so",
+      "implementation": "rmdir"
+    },
+    "fstat64": {
+      "library": "libc.so",
+      "implementation": "gfFstat"
+    },
+    "fchmod": {
+      "library": "libc.so",
+      "implementation": "fchmod"
+    },
+    "sendfile": {
+      "library": "libc.so",
+      "implementation": "gfSendfile"
+    },
+    "futimens": {
+      "library": "libc.so",
+      "implementation": "nxFutimens"
+    },
+    "time": {
+      "library": "libc.so",
+      "implementation": "time"
+    },
+    "lrand48": {
+      "library": "libc.so",
+      "implementation": "lrand48"
+    },
+    "open": {
+      "library": "libc.so",
+      "implementation": "gfOpen"
+    },
+    "geteuid": {
+      "library": "libc.so",
+      "implementation": "portUid"
+    },
+    "getegid": {
+      "library": "libc.so",
+      "implementation": "portUid"
+    },
+    "pthread_key_delete": {
+      "library": "libc.so",
+      "implementation": "guestKeyDelete"
+    },
+    "pthread_getspecific": {
+      "library": "libc.so",
+      "implementation": "guestGetSpecific"
+    },
+    "pthread_setspecific": {
+      "library": "libc.so",
+      "implementation": "guestSetSpecific"
+    },
+    "pthread_mutex_init": {
+      "library": "libc.so",
+      "implementation": "gmInit"
+    },
+    "pthread_mutex_destroy": {
+      "library": "libc.so",
+      "implementation": "gmDestroy"
+    },
+    "pthread_mutex_lock": {
+      "library": "libc.so",
+      "implementation": "gmLock"
+    },
+    "pthread_mutex_unlock": {
+      "library": "libc.so",
+      "implementation": "gmUnlock"
+    },
+    "strstr": {
+      "library": "libc.so",
+      "implementation": "strstr"
+    },
+    "pthread_mutexattr_init": {
+      "library": "libc.so",
+      "implementation": "gmAttrInit"
+    },
+    "pthread_mutexattr_settype": {
+      "library": "libc.so",
+      "implementation": "gmAttrSet"
+    },
+    "pthread_mutexattr_destroy": {
+      "library": "libc.so",
+      "implementation": "gAttrDestroy"
+    },
+    "pthread_rwlock_wrlock": {
+      "library": "libc.so",
+      "implementation": "guestRwWrite"
+    },
+    "pthread_rwlock_rdlock": {
+      "library": "libc.so",
+      "implementation": "guestRwRead"
+    },
+    "pthread_rwlock_unlock": {
+      "library": "libc.so",
+      "implementation": "guestRwUnlock"
+    },
+    "access": {
+      "library": "libc.so",
+      "implementation": "access"
+    },
+    "poll": {
+      "library": "libc.so",
+      "implementation": "portPoll"
+    },
+    "pthread_attr_init": {
+      "library": "libc.so",
+      "implementation": "portAttrInit"
+    },
+    "pthread_create": {
+      "library": "libc.so",
+      "implementation": "portCreate"
+    },
+    "pthread_attr_destroy": {
+      "library": "libc.so",
+      "implementation": "portAttrDestroy"
+    },
+    "pthread_self": {
+      "library": "libc.so",
+      "implementation": "guestThreadSelf"
+    },
+    "pthread_detach": {
+      "library": "libc.so",
+      "implementation": "pthread_detach"
+    },
+    "pthread_setname_np": {
+      "library": "libc.so",
+      "implementation": "nxSetThreadName"
+    },
+    "sched_yield": {
+      "library": "libc.so",
+      "implementation": "sched_yield"
+    },
+    "getcwd": {
+      "library": "libc.so",
+      "implementation": "getcwd"
+    },
+    "inet_pton": {
+      "library": "libc.so",
+      "implementation": "guestInetPton"
+    },
+    "getaddrinfo": {
+      "library": "libc.so",
+      "implementation": "offResolve"
+    },
+    "inet_ntop": {
+      "library": "libc.so",
+      "implementation": "guestInetNtop"
+    },
+    "freeaddrinfo": {
+      "library": "libc.so",
+      "implementation": "offFree"
+    },
+    "getnameinfo": {
+      "library": "libc.so",
+      "implementation": "nxNameInfo"
+    },
+    "gethostname": {
+      "library": "libc.so",
+      "implementation": "nxHostName"
+    },
+    "setsockopt": {
+      "library": "libc.so",
+      "implementation": "offSetOpt"
+    },
+    "bind": {
+      "library": "libc.so",
+      "implementation": "offAddr"
+    },
+    "getsockopt": {
+      "library": "libc.so",
+      "implementation": "offGetOpt"
+    },
+    "getsockname": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "getpeername": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "listen": {
+      "library": "libc.so",
+      "implementation": "offListen"
+    },
+    "shutdown": {
+      "library": "libc.so",
+      "implementation": "offListen"
+    },
+    "accept": {
+      "library": "libc.so",
+      "implementation": "offName"
+    },
+    "dup2": {
+      "library": "libc.so",
+      "implementation": "dup2"
+    },
+    "recvfrom": {
+      "library": "libc.so",
+      "implementation": "nxRecvFrom"
+    },
+    "send": {
+      "library": "libc.so",
+      "implementation": "offSend"
+    },
+    "sendmsg": {
+      "library": "libc.so",
+      "implementation": "nxSendMsg"
+    },
+    "recvmsg": {
+      "library": "libc.so",
+      "implementation": "nxRecvMsg"
+    },
+    "ioctl": {
+      "library": "libc.so",
+      "implementation": "portIoctl"
+    },
+    "isatty": {
+      "library": "libc.so",
+      "implementation": "isatty"
+    },
+    "lseek64": {
+      "library": "libc.so",
+      "implementation": "lseek"
+    },
+    "ftruncate": {
+      "library": "libc.so",
+      "implementation": "ftruncate"
+    },
+    "fsync": {
+      "library": "libc.so",
+      "implementation": "fsync"
+    },
+    "dup": {
+      "library": "libc.so",
+      "implementation": "dup"
+    },
+    "mmap64": {
+      "library": "libc.so",
+      "implementation": "portMmap"
+    },
+    "munmap": {
+      "library": "libc.so",
+      "implementation": "portMunmap"
+    },
+    "getpagesize": {
+      "library": "libc.so",
+      "implementation": "guestPageSize"
+    },
+    "pthread_cond_init": {
+      "library": "libc.so",
+      "implementation": "gcInit"
+    },
+    "pthread_cond_destroy": {
+      "library": "libc.so",
+      "implementation": "gcDestroy"
+    },
+    "pthread_cond_wait": {
+      "library": "libc.so",
+      "implementation": "gcWait"
+    },
+    "gettimeofday": {
+      "library": "libc.so",
+      "implementation": "guestTimeval"
+    },
+    "pthread_cond_timedwait": {
+      "library": "libc.so",
+      "implementation": "gcTimed"
+    },
+    "pthread_cond_broadcast": {
+      "library": "libc.so",
+      "implementation": "gcBroadcast"
+    },
+    "pthread_cond_signal": {
+      "library": "libc.so",
+      "implementation": "gcSignal"
+    },
+    "div": {
+      "library": "libc.so",
+      "implementation": "div"
+    },
+    "select": {
+      "library": "libc.so",
+      "implementation": "portSelect"
+    },
+    "atoi": {
+      "library": "libc.so",
+      "implementation": "atoi"
+    },
+    "sysconf": {
+      "library": "libc.so",
+      "implementation": "portSysconf"
+    },
+    "uname": {
+      "library": "libc.so",
+      "implementation": "guestUname"
+    },
+    "setenv": {
+      "library": "libc.so",
+      "implementation": "setenv"
+    },
+    "unsetenv": {
+      "library": "libc.so",
+      "implementation": "unsetenv"
+    },
+    "memalign": {
+      "library": "libc.so",
+      "implementation": "nxMemalign"
+    },
+    "getpid": {
+      "library": "libc.so",
+      "implementation": "portProcId"
+    },
+    "sprintf": {
+      "library": "libc.so",
+      "implementation": "sprintf"
+    },
+    "clock_gettime": {
+      "library": "libc.so",
+      "implementation": "guestClockTime"
+    },
+    "clock_getres": {
+      "library": "libc.so",
+      "implementation": "guestClockRes"
+    },
+    "mktime": {
+      "library": "libc.so",
+      "implementation": "portMktime"
+    },
+    "localtime": {
+      "library": "libc.so",
+      "implementation": "portLocaltime"
+    },
+    "strftime": {
+      "library": "libc.so",
+      "implementation": "portStrftime"
+    },
+    "gmtime": {
+      "library": "libc.so",
+      "implementation": "guestGmtime"
+    },
+    "difftime": {
+      "library": "libc.so",
+      "implementation": "difftime"
+    },
+    "vsnprintf": {
+      "library": "libc.so",
+      "implementation": "vsnprintf"
+    },
+    "strlcpy": {
+      "library": "libc.so",
+      "implementation": "strlcpy"
+    },
+    "strtol": {
+      "library": "libc.so",
+      "implementation": "strtol"
+    },
+    "wmemchr": {
+      "library": "libc.so",
+      "implementation": "wmemchr"
+    },
+    "atol": {
+      "library": "libc.so",
+      "implementation": "atol"
+    },
+    "clock": {
+      "library": "libc.so",
+      "implementation": "clock"
+    },
+    "nanosleep": {
+      "library": "libc.so",
+      "implementation": "nanosleep"
+    },
+    "madvise": {
+      "library": "libc.so",
+      "implementation": "portAdvise"
+    },
+    "fread": {
+      "library": "libc.so",
+      "implementation": "stream_fread"
+    },
+    "pthread_getattr_np": {
+      "library": "libc.so",
+      "implementation": "nxGetThreadAttr"
+    },
+    "pthread_attr_getstack": {
+      "library": "libc.so",
+      "implementation": "nxGetStack"
+    },
+    "pthread_sigmask": {
+      "library": "libc.so",
+      "implementation": "nxThreadSigmask"
+    },
+    "sem_post": {
+      "library": "libc.so",
+      "implementation": "gsPost"
+    },
+    "pthread_kill": {
+      "library": "libc.so",
+      "implementation": "nxThreadKill"
+    },
+    "sem_timedwait": {
+      "library": "libc.so",
+      "implementation": "gsTimedWait"
+    },
+    "sem_wait": {
+      "library": "libc.so",
+      "implementation": "gsWait"
+    },
+    "sem_init": {
+      "library": "libc.so",
+      "implementation": "gsInit"
+    },
+    "pthread_join": {
+      "library": "libc.so",
+      "implementation": "pthread_join"
+    },
+    "sem_getvalue": {
+      "library": "libc.so",
+      "implementation": "gsValue"
+    },
+    "usleep": {
+      "library": "libc.so",
+      "implementation": "usleep"
+    },
+    "vfprintf": {
+      "library": "libc.so",
+      "implementation": "stream_vfprintf"
+    },
+    "fflush": {
+      "library": "libc.so",
+      "implementation": "stream_fflush"
+    },
+    "syscall": {
+      "library": "libc.so",
+      "implementation": "portSyscall"
+    },
+    "posix_memalign": {
+      "library": "libc.so",
+      "implementation": "guestAlignedAlloc"
+    },
+    "wcslen": {
+      "library": "libc.so",
+      "implementation": "wcslen"
+    },
+    "wmemcmp": {
+      "library": "libc.so",
+      "implementation": "wmemcmp"
+    },
+    "strtoll": {
+      "library": "libc.so",
+      "implementation": "strtoll"
+    },
+    "strtoull": {
+      "library": "libc.so",
+      "implementation": "strtoull"
+    },
+    "strtof": {
+      "library": "libc.so",
+      "implementation": "strtof"
+    },
+    "strtod": {
+      "library": "libc.so",
+      "implementation": "strtod"
+    },
+    "strtold": {
+      "library": "libc.so",
+      "implementation": "strtold"
+    },
+    "wcstoul": {
+      "library": "libc.so",
+      "implementation": "wcstoul"
+    },
+    "wcstoll": {
+      "library": "libc.so",
+      "implementation": "wcstoll"
+    },
+    "wcstoull": {
+      "library": "libc.so",
+      "implementation": "wcstoull"
+    },
+    "wcstof": {
+      "library": "libc.so",
+      "implementation": "wcstof"
+    },
+    "wcstod": {
+      "library": "libc.so",
+      "implementation": "wcstod"
+    },
+    "wcstold": {
+      "library": "libc.so",
+      "implementation": "wcstold"
+    },
+    "swprintf": {
+      "library": "libc.so",
+      "implementation": "swprintf"
+    },
+    "wcstol": {
+      "library": "libc.so",
+      "implementation": "wcstol"
+    },
+    "strerror_r": {
+      "library": "libc.so",
+      "implementation": "portStrerrorR"
+    },
+    "pthread_mutex_trylock": {
+      "library": "libc.so",
+      "implementation": "gmTry"
+    },
+    "fclose": {
+      "library": "libc.so",
+      "implementation": "stream_fclose"
+    },
+    "fwrite": {
+      "library": "libc.so",
+      "implementation": "stream_fwrite"
+    },
+    "fseeko": {
+      "library": "libc.so",
+      "implementation": "stream_fseeko"
+    },
+    "ftell": {
+      "library": "libc.so",
+      "implementation": "stream_ftell"
+    },
+    "newlocale": {
+      "library": "libc.so",
+      "implementation": "portNewLocale"
+    },
+    "uselocale": {
+      "library": "libc.so",
+      "implementation": "uselocale"
+    },
+    "vsscanf": {
+      "library": "libc.so",
+      "implementation": "vsscanf"
+    },
+    "strftime_l": {
+      "library": "libc.so",
+      "implementation": "portStrftimeL"
+    },
+    "mbsrtowcs": {
+      "library": "libc.so",
+      "implementation": "guReadS"
+    },
+    "sscanf": {
+      "library": "libc.so",
+      "implementation": "sscanf"
+    },
+    "vasprintf": {
+      "library": "libc.so",
+      "implementation": "vasprintf"
+    },
+    "freelocale": {
+      "library": "libc.so",
+      "implementation": "freelocale"
+    },
+    "strcoll_l": {
+      "library": "libc.so",
+      "implementation": "strcoll_l"
+    },
+    "strxfrm_l": {
+      "library": "libc.so",
+      "implementation": "strxfrm_l"
+    },
+    "wcscoll_l": {
+      "library": "libc.so",
+      "implementation": "wcscoll_l"
+    },
+    "wcsxfrm_l": {
+      "library": "libc.so",
+      "implementation": "wcsxfrm_l"
+    },
+    "iswspace_l": {
+      "library": "libc.so",
+      "implementation": "iswspace_l"
+    },
+    "iswcntrl_l": {
+      "library": "libc.so",
+      "implementation": "iswcntrl_l"
+    },
+    "iswupper_l": {
+      "library": "libc.so",
+      "implementation": "iswupper_l"
+    },
+    "iswalpha_l": {
+      "library": "libc.so",
+      "implementation": "iswalpha_l"
+    },
+    "iswdigit_l": {
+      "library": "libc.so",
+      "implementation": "iswdigit_l"
+    },
+    "iswpunct_l": {
+      "library": "libc.so",
+      "implementation": "iswpunct_l"
+    },
+    "iswxdigit_l": {
+      "library": "libc.so",
+      "implementation": "iswxdigit_l"
+    },
+    "iswblank_l": {
+      "library": "libc.so",
+      "implementation": "iswblank_l"
+    },
+    "towupper_l": {
+      "library": "libc.so",
+      "implementation": "towupper_l"
+    },
+    "towlower_l": {
+      "library": "libc.so",
+      "implementation": "towlower_l"
+    },
+    "btowc": {
+      "library": "libc.so",
+      "implementation": "btowc"
+    },
+    "wctob": {
+      "library": "libc.so",
+      "implementation": "wctob"
+    },
+    "wcsnrtombs": {
+      "library": "libc.so",
+      "implementation": "guWriteN"
+    },
+    "wcrtomb": {
+      "library": "libc.so",
+      "implementation": "guWrite"
+    },
+    "mbsnrtowcs": {
+      "library": "libc.so",
+      "implementation": "guReadN"
+    },
+    "mbrtowc": {
+      "library": "libc.so",
+      "implementation": "guRead"
+    },
+    "mbtowc": {
+      "library": "libc.so",
+      "implementation": "guLegacy"
+    },
+    "mbrlen": {
+      "library": "libc.so",
+      "implementation": "guLen"
+    },
+    "localeconv": {
+      "library": "libc.so",
+      "implementation": "nxLocaleConv"
+    },
+    "strtoll_l": {
+      "library": "libc.so",
+      "implementation": "strtoll_l"
+    },
+    "strtoull_l": {
+      "library": "libc.so",
+      "implementation": "strtoull_l"
+    },
+    "strtold_l": {
+      "library": "libc.so",
+      "implementation": "strtold_l"
+    },
+    "fputc": {
+      "library": "libc.so",
+      "implementation": "stream_fputc"
+    },
+    "android_set_abort_message": {
+      "library": "libc.so",
+      "implementation": "portAbortMessage"
+    },
+    "openlog": {
+      "library": "libc.so",
+      "implementation": "portOpenLog"
+    },
+    "syslog": {
+      "library": "libc.so",
+      "implementation": "portSyslog"
+    },
+    "closelog": {
+      "library": "libc.so",
+      "implementation": "portCloseLog"
+    },
+    "getauxval": {
+      "library": "libc.so",
+      "implementation": "portAux"
+    }
+  },
+  "lib_burst_generated.so": {
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "__register_atfork@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAtfork"
+    },
+    "strlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "strlen"
+    }
+  },
+  "libc++_shared.so": {
+    "free@LIBC": {
+      "library": "libc.so",
+      "implementation": "free"
+    },
+    "__sF@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStandardFiles"
+    },
+    "__cxa_thread_atexit_impl": {
+      "library": "libc.so",
+      "implementation": "nxThreadAtExit"
+    },
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "pthread_mutex_lock@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmLock"
+    },
+    "syscall@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSyscall"
+    },
+    "pthread_cond_wait@LIBC": {
+      "library": "libc.so",
+      "implementation": "gcWait"
+    },
+    "pthread_mutex_unlock@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmUnlock"
+    },
+    "pthread_cond_broadcast@LIBC": {
+      "library": "libc.so",
+      "implementation": "gcBroadcast"
+    },
+    "fwrite@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fwrite"
+    },
+    "vfprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_vfprintf"
+    },
+    "fputc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fputc"
+    },
+    "vasprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "vasprintf"
+    },
+    "android_set_abort_message@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAbortMessage"
+    },
+    "openlog@LIBC": {
+      "library": "libc.so",
+      "implementation": "portOpenLog"
+    },
+    "syslog@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSyslog"
+    },
+    "closelog@LIBC": {
+      "library": "libc.so",
+      "implementation": "portCloseLog"
+    },
+    "abort@LIBC": {
+      "library": "libc.so",
+      "implementation": "abort"
+    },
+    "posix_memalign@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestAlignedAlloc"
+    },
+    "memset@LIBC": {
+      "library": "libc.so",
+      "implementation": "memset"
+    },
+    "strcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcmp"
+    },
+    "strlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "strlen"
+    },
+    "malloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "malloc"
+    },
+    "realloc@LIBC": {
+      "library": "libc.so",
+      "implementation": "realloc"
+    },
+    "fprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fprintf"
+    },
+    "memcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcmp"
+    },
+    "memcpy@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcpy"
+    },
+    "memmove@LIBC": {
+      "library": "libc.so",
+      "implementation": "memmove"
+    },
+    "memchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "memchr"
+    },
+    "snprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "snprintf"
+    },
+    "__assert2@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAssert"
+    },
+    "pthread_setspecific@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestSetSpecific"
+    },
+    "pthread_key_create@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestKeyCreate"
+    },
+    "clock_gettime@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestClockTime"
+    },
+    "__errno@LIBC": {
+      "library": "libc.so",
+      "implementation": "portErrno"
+    },
+    "vsnprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "vsnprintf"
+    },
+    "wcslen@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcslen"
+    },
+    "wmemchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "wmemchr"
+    },
+    "wmemcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "wmemcmp"
+    },
+    "strtoul@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoul"
+    },
+    "strtoll@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoll"
+    },
+    "strtoull@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoull"
+    },
+    "strtof@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtof"
+    },
+    "strtod@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtod"
+    },
+    "strtold@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtold"
+    },
+    "wcstoul@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstoul"
+    },
+    "wcstoll@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstoll"
+    },
+    "wcstoull@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstoull"
+    },
+    "wcstof@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstof"
+    },
+    "wcstod@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstod"
+    },
+    "wcstold@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstold"
+    },
+    "swprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "swprintf"
+    },
+    "strtol@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtol"
+    },
+    "wcstol@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcstol"
+    },
+    "strerror_r@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStrerrorR"
+    },
+    "pthread_self@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestThreadSelf"
+    },
+    "pthread_cond_destroy@LIBC": {
+      "library": "libc.so",
+      "implementation": "gcDestroy"
+    },
+    "pthread_cond_signal@LIBC": {
+      "library": "libc.so",
+      "implementation": "gcSignal"
+    },
+    "pthread_cond_timedwait@LIBC": {
+      "library": "libc.so",
+      "implementation": "gcTimed"
+    },
+    "pthread_getspecific@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestGetSpecific"
+    },
+    "pthread_mutex_destroy@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmDestroy"
+    },
+    "pthread_mutex_trylock@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmTry"
+    },
+    "pthread_mutexattr_init@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmAttrInit"
+    },
+    "pthread_mutexattr_settype@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmAttrSet"
+    },
+    "pthread_mutex_init@LIBC": {
+      "library": "libc.so",
+      "implementation": "gmInit"
+    },
+    "pthread_mutexattr_destroy@LIBC": {
+      "library": "libc.so",
+      "implementation": "gAttrDestroy"
+    },
+    "pthread_join@LIBC": {
+      "library": "libc.so",
+      "implementation": "pthread_join"
+    },
+    "pthread_detach@LIBC": {
+      "library": "libc.so",
+      "implementation": "pthread_detach"
+    },
+    "sysconf@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSysconf"
+    },
+    "nanosleep@LIBC": {
+      "library": "libc.so",
+      "implementation": "nanosleep"
+    },
+    "open@LIBC": {
+      "library": "libc.so",
+      "implementation": "gfOpen"
+    },
+    "close@LIBC": {
+      "library": "libc.so",
+      "implementation": "close"
+    },
+    "read@LIBC": {
+      "library": "libc.so",
+      "implementation": "read"
+    },
+    "ioctl@LIBC": {
+      "library": "libc.so",
+      "implementation": "portIoctl"
+    },
+    "fopen@LIBC": {
+      "library": "libc.so",
+      "implementation": "fopen"
+    },
+    "fseek@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fseek"
+    },
+    "fclose@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fclose"
+    },
+    "fread@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fread"
+    },
+    "fseeko@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fseeko"
+    },
+    "ftello@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_ftello"
+    },
+    "fflush@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fflush"
+    },
+    "ungetc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_ungetc"
+    },
+    "getc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_getc"
+    },
+    "ungetwc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_ungetwc"
+    },
+    "getwc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_getwc"
+    },
+    "fputwc@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fputwc"
+    },
+    "newlocale@LIBC": {
+      "library": "libc.so",
+      "implementation": "portNewLocale"
+    },
+    "uselocale@LIBC": {
+      "library": "libc.so",
+      "implementation": "uselocale"
+    },
+    "vsscanf@LIBC": {
+      "library": "libc.so",
+      "implementation": "vsscanf"
+    },
+    "strftime_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStrftimeL"
+    },
+    "mbsrtowcs@LIBC": {
+      "library": "libc.so",
+      "implementation": "guReadS"
+    },
+    "sscanf@LIBC": {
+      "library": "libc.so",
+      "implementation": "sscanf"
+    },
+    "setlocale@LIBC": {
+      "library": "libc.so",
+      "implementation": "portSetLocale"
+    },
+    "freelocale@LIBC": {
+      "library": "libc.so",
+      "implementation": "freelocale"
+    },
+    "strcoll_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcoll_l"
+    },
+    "strxfrm_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "strxfrm_l"
+    },
+    "wcscoll_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcscoll_l"
+    },
+    "wcsxfrm_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "wcsxfrm_l"
+    },
+    "iswlower_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswlower_l"
+    },
+    "iswspace_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswspace_l"
+    },
+    "iswprint_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswprint_l"
+    },
+    "iswcntrl_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswcntrl_l"
+    },
+    "iswupper_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswupper_l"
+    },
+    "iswalpha_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswalpha_l"
+    },
+    "iswdigit_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswdigit_l"
+    },
+    "iswpunct_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswpunct_l"
+    },
+    "iswxdigit_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswxdigit_l"
+    },
+    "iswblank_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "iswblank_l"
+    },
+    "towupper_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "towupper_l"
+    },
+    "towlower_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "towlower_l"
+    },
+    "btowc@LIBC": {
+      "library": "libc.so",
+      "implementation": "btowc"
+    },
+    "wctob@LIBC": {
+      "library": "libc.so",
+      "implementation": "wctob"
+    },
+    "wcsnrtombs@LIBC": {
+      "library": "libc.so",
+      "implementation": "guWriteN"
+    },
+    "wcrtomb@LIBC": {
+      "library": "libc.so",
+      "implementation": "guWrite"
+    },
+    "mbsnrtowcs@LIBC": {
+      "library": "libc.so",
+      "implementation": "guReadN"
+    },
+    "mbrtowc@LIBC": {
+      "library": "libc.so",
+      "implementation": "guRead"
+    },
+    "mbtowc@LIBC": {
+      "library": "libc.so",
+      "implementation": "guLegacy"
+    },
+    "__ctype_get_mb_cur_max@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestMbMax"
+    },
+    "mbrlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "guLen"
+    },
+    "localeconv@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxLocaleConv"
+    },
+    "strtoll_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoll_l"
+    },
+    "strtoull_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoull_l"
+    },
+    "strtold_l@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtold_l"
+    },
+    "lstat@LIBC": {
+      "library": "libc.so",
+      "implementation": "gfLstat"
+    },
+    "stat@LIBC": {
+      "library": "libc.so",
+      "implementation": "gfStat"
+    },
+    "readdir@LIBC": {
+      "library": "libc.so",
+      "implementation": "portReadDir"
+    },
+    "closedir@LIBC": {
+      "library": "libc.so",
+      "implementation": "closedir"
+    },
+    "opendir@LIBC": {
+      "library": "libc.so",
+      "implementation": "opendir"
+    },
+    "realpath@LIBC": {
+      "library": "libc.so",
+      "implementation": "realpath"
+    },
+    "symlink@LIBC": {
+      "library": "libc.so",
+      "implementation": "symlink"
+    },
+    "link@LIBC": {
+      "library": "libc.so",
+      "implementation": "link"
+    },
+    "mkdir@LIBC": {
+      "library": "libc.so",
+      "implementation": "mkdir"
+    },
+    "fchmod@LIBC": {
+      "library": "libc.so",
+      "implementation": "fchmod"
+    },
+    "ftruncate@LIBC": {
+      "library": "libc.so",
+      "implementation": "ftruncate"
+    },
+    "sendfile@LIBC": {
+      "library": "libc.so",
+      "implementation": "gfSendfile"
+    },
+    "readlink@LIBC": {
+      "library": "libc.so",
+      "implementation": "readlink"
+    },
+    "pathconf@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxPathConf"
+    },
+    "getcwd@LIBC": {
+      "library": "libc.so",
+      "implementation": "getcwd"
+    },
+    "chdir@LIBC": {
+      "library": "libc.so",
+      "implementation": "chdir"
+    },
+    "utimensat@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxUtimensAt"
+    },
+    "fchmodat@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxFchmodAt"
+    },
+    "remove@LIBC": {
+      "library": "libc.so",
+      "implementation": "remove"
+    },
+    "openat@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxOpenAt"
+    },
+    "fdopendir@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxFdOpenDir"
+    },
+    "unlinkat@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxUnlinkAt"
+    },
+    "rename@LIBC": {
+      "library": "libc.so",
+      "implementation": "rename"
+    },
+    "truncate@LIBC": {
+      "library": "libc.so",
+      "implementation": "truncate"
+    },
+    "statvfs@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxStatvfs"
+    },
+    "getenv@LIBC": {
+      "library": "libc.so",
+      "implementation": "getenv"
+    },
+    "fstat@LIBC": {
+      "library": "libc.so",
+      "implementation": "gfFstat"
+    },
+    "strncmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strncmp"
+    },
+    "pthread_rwlock_unlock@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestRwUnlock"
+    },
+    "__system_property_get@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpGet"
+    },
+    "getauxval@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAux"
+    },
+    "pthread_rwlock_rdlock@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestRwRead"
+    },
+    "pthread_key_delete@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestKeyDelete"
+    },
+    "pthread_once@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicOnce"
+    },
+    "pthread_rwlock_wrlock@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestRwWrite"
+    },
+    "getpid@LIBC": {
+      "library": "libc.so",
+      "implementation": "portProcId"
+    },
+    "dl_iterate_phdr@LIBC": {
+      "library": "libdl.so",
+      "implementation": "portIteratePhdr"
+    }
+  },
+  "libswappywrapper.so": {
+    "__cxa_finalize@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicFinalize"
+    },
+    "__cxa_atexit@LIBC": {
+      "library": "libc.so",
+      "implementation": "bionicAtExit"
+    },
+    "__register_atfork@LIBC": {
+      "library": "libc.so",
+      "implementation": "portAtfork"
+    },
+    "__android_log_vprint": {
+      "library": "liblog.so",
+      "implementation": "guestLogVprint"
+    },
+    "__stack_chk_fail@LIBC": {
+      "library": "libc.so",
+      "implementation": "portStackFail"
+    },
+    "ANativeWindow_acquire": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_acquire"
+    },
+    "ALooper_acquire": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_acquire"
+    },
+    "ALooper_release": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_release"
+    },
+    "ALooper_prepare": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_prepare"
+    },
+    "ANativeWindow_release": {
+      "library": "libandroid.so",
+      "implementation": "ANativeWindow_release"
+    },
+    "ALooper_wake": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_wake"
+    },
+    "ALooper_pollOnce": {
+      "library": "libandroid.so",
+      "implementation": "ALooper_pollOnce"
+    },
+    "abort@LIBC": {
+      "library": "libc.so",
+      "implementation": "abort"
+    },
+    "gettid@LIBC": {
+      "library": "libc.so",
+      "implementation": "portThreadId"
+    },
+    "pthread_create@LIBC": {
+      "library": "libc.so",
+      "implementation": "portCreate"
+    },
+    "pthread_setspecific@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestSetSpecific"
+    },
+    "sched_getaffinity@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxGetAffinity"
+    },
+    "sched_setaffinity@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxSetAffinity"
+    },
+    "__android_log_print": {
+      "library": "liblog.so",
+      "implementation": "guestLogPrint"
+    },
+    "dlopen@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlOpen"
+    },
+    "dlsym@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlSym"
+    },
+    "lldiv@LIBC": {
+      "library": "libc.so",
+      "implementation": "lldiv"
+    },
+    "memcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcmp"
+    },
+    "memcpy@LIBC": {
+      "library": "libc.so",
+      "implementation": "memcpy"
+    },
+    "memmove@LIBC": {
+      "library": "libc.so",
+      "implementation": "memmove"
+    },
+    "pthread_self@LIBC": {
+      "library": "libc.so",
+      "implementation": "guestThreadSelf"
+    },
+    "pthread_setname_np@LIBC": {
+      "library": "libc.so",
+      "implementation": "nxSetThreadName"
+    },
+    "__strlen_chk@LIBC": {
+      "library": "libc.so",
+      "implementation": "portCheckedStrlen"
+    },
+    "atol@LIBC": {
+      "library": "libc.so",
+      "implementation": "atol"
+    },
+    "fclose@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fclose"
+    },
+    "fgets@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fgets"
+    },
+    "fopen@LIBC": {
+      "library": "libc.so",
+      "implementation": "fopen"
+    },
+    "memchr@LIBC": {
+      "library": "libc.so",
+      "implementation": "memchr"
+    },
+    "strlen@LIBC": {
+      "library": "libc.so",
+      "implementation": "strlen"
+    },
+    "vsnprintf@LIBC": {
+      "library": "libc.so",
+      "implementation": "vsnprintf"
+    },
+    "dlclose@LIBC": {
+      "library": "libdl.so",
+      "implementation": "gDlClose"
+    },
+    "fflush@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fflush"
+    },
+    "fread@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fread"
+    },
+    "fseeko@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fseeko"
+    },
+    "ftello@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_ftello"
+    },
+    "fwrite@LIBC": {
+      "library": "libc.so",
+      "implementation": "stream_fwrite"
+    },
+    "remove@LIBC": {
+      "library": "libc.so",
+      "implementation": "remove"
+    },
+    "strcmp@LIBC": {
+      "library": "libc.so",
+      "implementation": "strcmp"
+    },
+    "__system_property_get@LIBC": {
+      "library": "libc.so",
+      "implementation": "gpGet"
+    },
+    "strtoll@LIBC": {
+      "library": "libc.so",
+      "implementation": "strtoll"
+    }
+  }
+}

@@ -1,0 +1,1145 @@
+Gambonanza NX 1.1.0
+LOG_MODE quiet (written on exit, HOME or crash)
+BOOT_MS stage=start ms=0
+CPU_BOOST fastload=0x0
+UNIX_PATHS chdir=0 stat=1
+GC enabled (signals at safe points)
+DISPLAY_PROBE skipped (hold L to run it)
+SYS_FILES cores=3 total_mb=3189 free_mb=2391
+BOOT_MS stage=inspect ms=25
+APK_MATCH cached (delete apk.verified to hash again)
+BOOT_MS stage=apk_check ms=31
+BOOT_MS stage=assets_ready ms=59
+ENTRY_CRC_OK lib/arm64-v8a/libmain.so bytes=6696
+BOOT_MS stage=libmain.so ms=62
+PT_LOAD_STAGED segments=4 span=53648
+RELATIVE_APPLIED 9 local_symbols_applied=0 named_relocations_pending=12
+ENTRY_CRC_OK lib/arm64-v8a/libunity.so bytes=23722096
+BOOT_MS stage=libunity.so ms=957
+PT_LOAD_STAGED segments=6 span=23786032
+UNITY_TEXT_VERIFIED bytes=16676112 JNI_OnLoad_va=0x7d2e70
+UNITY_TEXT_RX_RESULT bytes=16676112 rc=0 passed=1
+UNITY_HANDLE_RESULT path_alias_symbol_close=1
+RELATIVE_APPLIED 35189 local_symbols_applied=0 named_relocations_pending=357
+UNITY_INIT_ARRAY targets_verified=480 executed=0
+ENTRY_CRC_OK lib/arm64-v8a/libil2cpp.so bytes=98986048
+BOOT_MS stage=libil2cpp.so ms=3284
+PT_LOAD_STAGED segments=6 span=99049920
+RELATIVE_APPLIED 622773 local_symbols_applied=0 named_relocations_pending=2584
+ENTRY_CRC_OK lib/arm64-v8a/lib_burst_generated.so bytes=93640
+BOOT_MS stage=lib_burst_generated.so ms=3370
+PT_LOAD_STAGED segments=4 span=141112
+RELATIVE_APPLIED 3 local_symbols_applied=0 named_relocations_pending=166
+ENTRY_CRC_OK lib/arm64-v8a/libc++_shared.so bytes=1292904
+BOOT_MS stage=libc++_shared.so ms=3418
+PT_LOAD_STAGED segments=4 span=1370960
+RELATIVE_APPLIED 1587 local_symbols_applied=0 named_relocations_pending=2671
+ENTRY_CRC_OK lib/arm64-v8a/libswappywrapper.so bytes=329856
+BOOT_MS stage=libswappywrapper.so ms=3435
+PT_LOAD_STAGED segments=7 span=426496
+RELATIVE_APPLIED 165 local_symbols_applied=0 named_relocations_pending=535
+BOUND libmain.so self=0 dependency=0 host=12
+BOUND libunity.so self=1 dependency=0 host=354
+BOUND libil2cpp.so self=2292 dependency=0 host=292
+BOUND lib_burst_generated.so self=162 dependency=0 host=4
+BOUND libc++_shared.so self=2508 dependency=0 host=163
+BOUND libswappywrapper.so self=419 dependency=71 host=45
+GROUP_BIND_COMPLETE modules=6 slots=6325 target_only=0
+BOOT_MS stage=bind ms=3441
+MATH_ENTER sqrtf
+MATH_RESULT sqrtf got=9 expected=9 ok=1
+MATH_ENTER cosf
+MATH_RESULT cosf got=1 expected=1 ok=1
+MATH_ENTER sinf
+MATH_RESULT sinf got=0 expected=0 ok=1
+MATH_ENTER powf
+MATH_RESULT powf got=32 expected=32 ok=1
+MATH_ENTER cos
+MATH_RESULT cos got=1 expected=1 ok=1
+MATH_ENTER pow
+MATH_RESULT pow got=27 expected=27 ok=1
+MATH_ENTER exp2
+MATH_RESULT exp2 got=32 expected=32 ok=1
+MATH_ENTER log2f
+MATH_RESULT log2f got=3 expected=3 ok=1
+MATH_TEST_COMPLETE passed=8
+ZLIB_STREAM_ENTER
+ZLIB_STREAM_RESULT inflate=1 end=0 content_ok=1
+UNITY_STREAM_ENTER
+UNITY_STREAM_RESULT passed=1
+FINAL_IMPORTS pipe_signal_stdio_policy=1
+IP_CONVERSION_RESULT optional=1 passed=0
+PLATFORM_RESULT fd=1 clocks=1 page=4096 stdout=1 passed=1
+LIBDL_PROVIDER_RESULT passed=1
+SYNC_BATCH timed=1 signaled=1 token=1 passed=1
+SERVICES_BATCH properties=1 utc=1
+FILE_ABI_BATCH passed=1
+UTF8_BATCH passed=1
+RWLOCK_BASIC passed=1
+TLS_KEY_BATCH count=128 passed=1
+THREAD_IDENTITY passed=1
+TLS_THREAD_RESULT isolated=1 destructors=1 passed=1
+UNITY_PAGE_RANGE segment=0 offset=0x0 bytes=0x4f1000 flags=4
+UNITY_PAGE_RANGE segment=1 offset=0x4f4000 bytes=0xfe8000 flags=5
+UNITY_PAGE_RANGE segment=2 offset=0x14df000 bytes=0x55000 flags=4
+UNITY_PAGE_RANGE segment=3 offset=0x1536000 bytes=0x172000 flags=6
+UNITY_PAGE_RANGE segment=4 offset=0x16ac000 bytes=0x3000 flags=4
+UNITY_PAGE_RANGE segment=5 offset=0x16af000 bytes=0x1000 flags=6
+UNITY_RUNTIME_LAYOUT internal_relocations=35190 initializer_targets=480 valid=1
+UNITY_MAP segment=0 offset=0x0 rc=0x0
+UNITY_PERMISSIONS segment=0 perm=1 rc=0x0
+UNITY_MAP segment=1 offset=0x4f4000 rc=0x0
+UNITY_PERMISSIONS segment=1 perm=5 rc=0x0
+UNITY_MAP segment=2 offset=0x14df000 rc=0x0
+UNITY_PERMISSIONS segment=2 perm=1 rc=0x0
+UNITY_MAP segment=3 offset=0x1536000 rc=0x0
+UNITY_PERMISSIONS segment=3 perm=3 rc=0x0
+UNITY_MAP segment=4 offset=0x16ac000 rc=0x0
+UNITY_PERMISSIONS segment=4 perm=1 rc=0x0
+UNITY_MAP segment=5 offset=0x16af000 rc=0x0
+UNITY_PERMISSIONS segment=5 perm=3 rc=0x0
+UNITY_RUNTIME_MAP rc=0x0
+BOOT_MS stage=unity_map ms=3488
+DIAG_START unity_base=0x0
+LIBMAIN_JNI_ENTER
+LIBMAIN_JNI_RETURN version=0x10006 registered=1
+NATIVE_LOAD_ENTER
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL libc.malloc
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL libc.memcpy
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.GetJavaVM
+RUNTIME_CALL libc.snprintf
+RUNTIME_DLOPEN request=1 path=/local/arm64-v8a/libunity.so result=opened mode=runtime
+UNITY_DLSYM name=JNI_OnLoad found=1
+SYSPROP_MISS name=ro.arch
+UNITY_INIT_DONE count=480
+UI_LOOPER prepared=1
+UNITY_JNI_ENTER
+VA_REGION stack=0x8000000 size=0x78000000
+MMAP_RESERVE addr=0x70000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x10000000
+MUNMAP_GHOST addr=0x80000000 len=0xffff000
+MADVISE_RESERVED addr=0x70000000 len=0x100000 advice=0
+MPROTECT_RESERVED addr=0x70000000 len=0x100000 prot=3 committed=0x100000
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayer count=12
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayerForActivityOrService count=20
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayerForGameActivity count=2
+UNITY_JNI_REGISTER class=com/unity3d/player/GoogleARCoreApi count=3
+UNITY_JNI_REGISTER class=com/unity3d/player/Camera2Wrapper count=5
+UNITY_JNI_REGISTER class=com/unity3d/player/HFPStatus count=2
+UNITY_JNI_REGISTER class=com/unity3d/player/AudioVolumeHandler count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityAccessibilityDelegate count=16
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityCoreAssetPacksStatusCallbacks count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/OrientationLockListener count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/SoftInputProvider count=1
+UNITY_JNI_RETURN version=0x10006
+BOOT_MS stage=jni_onload ms=3492
+UNITY_START_END version=0x10006 lifecycle=pending
+DIAG_START unity_base=0xe28734000
+THREAD_START slot=1 entry=0xecaf1d6b0
+THREAD_END slot=1 name=?
+SELF_TEST futex=1 timed_wait_ms=20 guest_thread_tls=1 passed=1
+RUNTIME_CALL UNITY_PLAYER_INIT_ENTER
+ALOG V Unity: Context Type: ActivityOrService
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_REGISTER class=bitter/jnibridge/JNIBridge count=1
+UNITY_JNI_STUB_MEMBER android/app/Activity getIntent ()Landroid/content/Intent;
+UNITY_JNI_STUB_CLASS android/content/Intent
+UNITY_JNI_STUB_MEMBER android/content/Intent getExtras ()Landroid/os/Bundle;
+UNITY_JNI_STUB_CLASS android/os/Bundle
+UNITY_JNI_STUB_MEMBER android/os/Bundle containsKey (Ljava/lang/String;)Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x10cac20
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/res/AssetManager open (Ljava/lang/String;)Ljava/io/InputStream;
+UNITY_JNI_STUB_TEXT android/content/res/AssetManager.open "bin/Data/boot.config"
+UNITY_JNI_ASSET_OPEN bin/Data/boot.config ok
+UNITY_JNI_STUB_CLASS java/io/InputStream
+UNITY_JNI_CLASS_REQUIRED java.io.IOException
+UNITY_JNI_STUB_CLASS java/io/IOException
+UNITY_JNI_CLASS_REQUIRED java.util.Scanner
+UNITY_JNI_STUB_CLASS java/util/Scanner
+UNITY_JNI_STUB_MEMBER java/util/Scanner <init> (Ljava/io/InputStream;Ljava/lang/String;)V
+UNITY_JNI_STUB_NEW java/util/Scanner
+UNITY_JNI_STUB_MEMBER java/util/Scanner useDelimiter (Ljava/lang/String;)Ljava/util/Scanner;
+UNITY_JNI_STUB_TEXT java/util/Scanner.useDelimiter "\z"
+UNITY_JNI_STUB_MEMBER java/util/Scanner next ()Ljava/lang/String;
+UNITY_JNI_SCANNER_TEXT bytes=195
+UNITY_JNI_CLASS_REQUIRED java.util.NoSuchElementException
+UNITY_JNI_STUB_CLASS java/util/NoSuchElementException
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_CLASS android/content/res/Configuration
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.content.pm.ActivityInfo
+UNITY_JNI_STUB_CLASS android/content/pm/ActivityInfo
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_PORTRAIT I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_PORTRAIT -> 1
+RUNTIME_CALL UNITY_PLAYER_RESUME_ENTER
+RUNTIME_CALL UNITY_PLAYER_SURFACE_ENTER
+RUNTIME_CALL UNITY_PLAYER_RENDER_ENTER
+PAD_CONNECTED 1 style=0x2 after_ms=0
+UNITY_PLAYER_FRAME_ENTER n=0
+BOOT_MS stage=first_frame ms=3562
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService executeMainThreadJobs ()V
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+DLOPEN_PROVIDER name=libc.so
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Process
+UNITY_JNI_STUB_CLASS android/os/Process
+UNITY_JNI_STUB_MEMBER android/os/Process setThreadPriority (II)V
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+THREAD_NAME slot=0 name=UnityMain
+FILE_OPEN path=/proc/self/maps flags=0x88000 fd=-1 errno=2
+MMAP_RESERVE addr=0x50000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x20000000
+MUNMAP_GHOST addr=0x60000000 len=0xffff000
+MADVISE_RESERVED addr=0x50000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x50000000 len=0x400000 prot=3 committed=0x500000
+MMAP_RESERVE addr=0x40000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x30000000
+MUNMAP_GHOST addr=0x50000000 len=0xffff000
+MADVISE_RESERVED addr=0x40000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x40000000 len=0x1000000 prot=3 committed=0x1500000
+ALOG I Unity: MemoryManager: Using 'Dynamic Heap' Allocator.
+MMAP_RESERVE addr=0xd80000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x40000000
+MUNMAP_GHOST addr=0xd90000000 len=0xffff000
+MADVISE_RESERVED addr=0xd80000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0xd80000000 len=0x1000000 prot=3 committed=0x2500000
+MMAP_RESERVE addr=0x940000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x50000000
+MUNMAP_GHOST addr=0x950000000 len=0xffff000
+MADVISE_RESERVED addr=0x940000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x940000000 len=0x400000 prot=3 committed=0x2900000
+MMAP_RESERVE addr=0x810000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x60000000
+MUNMAP_GHOST addr=0x820000000 len=0xffff000
+MADVISE_RESERVED addr=0x810000000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0x810000000 len=0x200000 prot=3 committed=0x2b00000
+MMAP_RESERVE addr=0x760000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x70000000
+MUNMAP_GHOST addr=0x770000000 len=0xffff000
+MADVISE_RESERVED addr=0x760000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x760000000 len=0x400000 prot=3 committed=0x2f00000
+MMAP_RESERVE addr=0x300000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x80000000
+MUNMAP_GHOST addr=0x310000000 len=0xffff000
+MADVISE_RESERVED addr=0x300000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x300000000 len=0x1000000 prot=3 committed=0x3f00000
+THREAD_START slot=1 unity_off=0xbc7c24
+MMAP_RESERVE addr=0xa60000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x90000000
+MUNMAP_GHOST addr=0xa70000000 len=0xffff000
+MADVISE_RESERVED addr=0xa60000000 len=0x100000 advice=0
+MPROTECT_RESERVED addr=0xa60000000 len=0x100000 prot=3 committed=0x4000000
+MADVISE_RESERVED addr=0x760800000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x760800000 len=0x10000 prot=3 committed=0x4010000
+THREAD_NAME slot=1 name=AssetGarbageCol
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+THREAD_START slot=2 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760820000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x760820000 len=0x10000 prot=3 committed=0x4020000
+THREAD_NAME slot=2 name=AssetGarbageCol
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+UNITY_JNI_CLASS_REQUIRED android.media.AudioManager$OnAudioFocusChangeListener
+UNITY_JNI_STUB_CLASS android/media/AudioManager$OnAudioFocusChangeListener
+UNITY_JNI_ARRAY type=L len=1 count=1 bytes=8
+UNITY_JNI_STUB_MEMBER bitter/jnibridge/JNIBridge newInterfaceProxy (J[Ljava/lang/Class;)Ljava/lang/Object;
+JAVA_PROXY_NEW ptr=0x50001ed0 first=android/media/AudioManager$OnAudioFocusChangeListener count=1
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService initializeGoogleAr ()Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x7acb1c
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService shouldSetGameState ()Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x7acb1c
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Environment
+UNITY_JNI_STUB_CLASS android/os/Environment
+UNITY_JNI_STUB_MEMBER android/os/Environment getExternalStorageState ()Ljava/lang/String;
+CONSOLE_LANGUAGE fr-FR (set=2)
+UNITY_JNI_STUB_STRING android/os/Environment getExternalStorageState "mounted"
+UNITY_JNI_STUB_MEMBER android/os/Environment MEDIA_MOUNTED Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Environment MEDIA_MOUNTED "mounted"
+UNITY_JNI_STUB_MEMBER java/lang/String equals (Ljava/lang/Object;)Z
+UNITY_JNI_STUB_SCALAR java/lang/String.equals -> 1
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_MEMBER java/io/File getParent ()Ljava/lang/String;
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+FILE_OPEN path=/switch/gambonanza/207bd70309d823707aed0d80e51bf27e flags=0x2 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/207bd70309d823707aed0d80e51bf27e flags=0x242 fd=6 errno=0
+FILE_UNLINK path=/switch/gambonanza/207bd70309d823707aed0d80e51bf27e_tmp rc=0 errno=0
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+MMAP addr=0x95fdc000 len=0x40000 prot=3 flags=0x20122 fd=-1 total=0x40000
+MUNMAP addr=0x95fdc000 len=0x40000 released=0x40000 total=0x0
+RUNTIME_CALL JNI.PushLocalFrame
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo splitPublicSourceDirs [Ljava/lang/String;
+RUNTIME_CALL GetObjectField unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10d070c
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/PlayAssetDeliveryUnityWrapper init (Lcom/unity3d/player/UnityPlayer;Landroid/content/Context;)Lcom/unity3d/player/PlayAssetDeliveryUnityWrapper;
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acee8
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object playCoreApiMissing ()Z
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityCoreAssetPacksStatusCallbacks <init> ()V
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acf54
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object registerDownloadStatusListener (Lcom/unity3d/player/IAssetPackManagerDownloadStatusCallback;)Ljava/lang/Object;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acbf4
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object getAssetPackState (Ljava/lang/String;Lcom/unity3d/player/IAssetPackManagerStatusQueryCallback;)V
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/Context getObbDirs ()[Ljava/io/File;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ccfc0
+UNITY_JNI_ARRAY type=L len=1 count=2 bytes=16
+UNITY_JNI_STUB_MEMBER android/content/Context getPackageManager ()Landroid/content/pm/PackageManager;
+UNITY_JNI_STUB_CLASS android/content/pm/PackageManager
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageManager getPackageInfo (Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getPackageInfo "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_CLASS android/content/pm/PackageInfo
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageInfo versionCode I
+UNITY_JNI_STUB_INT android/content/pm/PackageInfo.versionCode -> 157
+UNITY_JNI_STUB_MEMBER java/lang/String length ()I
+UNITY_JNI_STUB_SCALAR java/lang/String.length -> 24
+UNITY_JNI_STUB_SCALAR java/lang/String.length -> 30
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED java.lang.Runnable
+UNITY_JNI_STUB_CLASS java/lang/Runnable
+UNITY_JNI_ARRAY type=L len=1 count=3 bytes=24
+JAVA_PROXY_NEW ptr=0x500036b0 first=java/lang/Runnable count=1
+UNITY_JNI_DEFAULT slot=226 NewWeakGlobalRef unity_call_va=0x10eac80
+UNITY_JNI_STUB_MEMBER android/app/Activity runOnUiThread (Ljava/lang/Runnable;)V
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/Context MODE_PRIVATE I
+UNITY_JNI_DEFAULT slot=150 GetStaticIntField unity_call_va=0x10cc720
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/Context getSharedPreferences (Ljava/lang/String;I)Landroid/content/SharedPreferences;
+UNITY_JNI_STUB_TEXT android/content/Context.getSharedPreferences "com.strayfawnstudio.gambonanza.v2.playerprefs"
+UNITY_JNI_STUB_CLASS android/content/SharedPreferences
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences edit ()Landroid/content/SharedPreferences$Editor;
+UNITY_JNI_STUB_CLASS android/content/SharedPreferences$Editor
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences getInt (Ljava/lang/String;I)I
+UNITY_JNI_STUB_TEXT android/content/Context.getSharedPreferences "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences getAll ()Ljava/util/Map;
+UNITY_JNI_STUB_CLASS java/util/Map
+UNITY_JNI_STUB_MEMBER java/util/Map entrySet ()Ljava/util/Set;
+UNITY_JNI_STUB_CLASS java/util/Set
+UNITY_JNI_STUB_MEMBER java/util/Set iterator ()Ljava/util/Iterator;
+UNITY_JNI_STUB_CLASS java/util/Iterator
+UNITY_JNI_STUB_MEMBER java/util/Iterator hasNext ()Z
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences$Editor putInt (Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putInt "__UNITY_PLAYERPREFS_VERSION__"
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences$Editor apply ()V
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService supportsWindowInsetController ()Z
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService applyWindowUIChanges (Z)V
+SYSPROP_MISS name=ro.product.cpu.abi2
+SYSPROP_MISS name=ro.product.cpu.abi2
+SYSPROP_MISS name=ro.product.cpu.abi2
+ALOG I Unity: SystemInfo CPU = ARM64 FP ASIMD, Cores = 3, Memory = 3189mb
+
+ALOG I Unity: SystemInfo ARM big.LITTLE configuration: 3 big (mask: 0x7), 0 little (mask: 0x0)
+
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getPackageInfo "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageInfo versionName Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/pm/PackageInfo versionName "1.5.7"
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Build$VERSION
+UNITY_JNI_STUB_CLASS android/os/Build$VERSION
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION SDK_INT I
+UNITY_JNI_STUB_INT android/os/Build$VERSION.SDK_INT -> 33
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo minSdkVersion I
+UNITY_JNI_STUB_INT android/content/pm/ApplicationInfo.minSdkVersion -> 23
+RUNTIME_CALL JNI.PushLocalFrame (further calls not logged)
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo targetSdkVersion I
+UNITY_JNI_STUB_INT android/content/pm/ApplicationInfo.targetSdkVersion -> 34
+ALOG I Unity: ApplicationInfo 'com.strayfawnstudio.gambonanza', Version '1.5.7', Min API Level '23', Target API Level '34'
+
+ALOG I Unity: Built from '6000.3/respin/6000.3.28f1-21f78c3e21d1' branch, Version '6000.3.28f1 (8f082d2fe476)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+
+UNITY_JNI_CLASS_REQUIRED android.os.Build
+UNITY_JNI_STUB_CLASS android/os/Build
+UNITY_JNI_STUB_MEMBER android/os/Build MANUFACTURER Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build MANUFACTURER "Nintendo"
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/os/Build MODEL Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build MODEL "Switch"
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION RELEASE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build$VERSION RELEASE "13"
+RUNTIME_CALL JNI.GetStringUTFChars
+ALOG I Unity: Device Model 'Nintendo Switch', OS 'Android OS 13 (API 33)'
+
+UNITY_JNI_STUB_MEMBER java/lang/Object getClass ()Ljava/lang/Class;
+UNITY_JNI_STUB_MEMBER java/lang/ClassLoader findLibrary (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_TEXT java/lang/ClassLoader.findLibrary "il2cpp"
+UNITY_JNI_FIND_LIBRARY il2cpp -> libil2cpp.so
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+MODULE_MAPPED libil2cpp.so base=0x502868000 bytes=0x5e77000 relocations=625357
+MODULE_INIT libil2cpp.so init=0 array=22
+SYSPROP_MISS name=ro.arch
+MODULE_INIT_DONE libil2cpp.so
+DLOPEN_MODULE name=libil2cpp.so
+ALOG I IL2CPP: JNI_OnLoad
+MODULE_JNI_ONLOAD name=libil2cpp.so version=0x10006
+MMAP addr=0x8cad5000 len=0xbf4000 prot=1 flags=0x1 fd=7 total=0xbf4000
+MMAP addr=0x8c375000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xc34000
+MMAP addr=0x8c3b6000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xc74000
+MMAP addr=0x8c3f7000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xcb4000
+MMAP addr=0x8c438000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xcf4000
+THREAD_START slot=3 entry=0x504e60724
+SIGNAL_KILL sig=30 self=0 n=2
+SIGNAL_KILL sig=24 self=0 n=3
+THREAD_NAME slot=3 name=GC Finalizer
+SIGNAL_KILL sig=30 self=0 n=4
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/arm64/il2cpp.usym flags=0x0 fd=-1 errno=2
+FILE_ACCESS path=/switch/gambonanza/files/il2cpp/arm64 mode=0 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/il2cpp.usym flags=0x0 fd=-1 errno=2
+THREAD_START slot=4 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760840000 len=0x40000 advice=0
+MPROTECT_RESERVED addr=0x760840000 len=0x40000 prot=3 committed=0x4060000
+THREAD_NAME slot=4 name=Job.Worker 0
+THREAD_START slot=5 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7608c0000 len=0x40000 advice=0
+MPROTECT_RESERVED addr=0x7608c0000 len=0x40000 prot=3 committed=0x40a0000
+THREAD_NAME slot=5 name=Job.Worker 1
+THREAD_START slot=6 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760940000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760940000 len=0x8000 prot=3 committed=0x40b0000
+THREAD_NAME slot=6 name=Background Job.
+THREAD_START slot=7 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760950000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760950000 len=0x8000 prot=3 committed=0x40c0000
+THREAD_NAME slot=7 name=Background Job.
+THREAD_START slot=8 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760960000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760960000 len=0x8000 prot=3 committed=0x40d0000
+THREAD_NAME slot=8 name=Background Job.
+THREAD_START slot=9 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760970000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760970000 len=0x8000 prot=3 committed=0x40e0000
+THREAD_NAME slot=9 name=Background Job.
+THREAD_START slot=10 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760980000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760980000 len=0x8000 prot=3 committed=0x40f0000
+THREAD_NAME slot=10 name=Background Job.
+THREAD_START slot=11 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760990000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760990000 len=0x8000 prot=3 committed=0x4100000
+THREAD_NAME slot=11 name=Background Job.
+THREAD_START slot=12 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609a0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609a0000 len=0x8000 prot=3 committed=0x4110000
+THREAD_NAME slot=12 name=Background Job.
+THREAD_START slot=13 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609b0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609b0000 len=0x8000 prot=3 committed=0x4120000
+THREAD_NAME slot=13 name=Background Job.
+THREAD_START slot=14 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609c0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609c0000 len=0x8000 prot=3 committed=0x4130000
+THREAD_NAME slot=14 name=Background Job.
+THREAD_START slot=15 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609d0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609d0000 len=0x8000 prot=3 committed=0x4140000
+THREAD_NAME slot=15 name=Background Job.
+THREAD_START slot=16 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609e0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609e0000 len=0x8000 prot=3 committed=0x4150000
+THREAD_NAME slot=16 name=Background Job.
+THREAD_START slot=17 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x7609f0000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x7609f0000 len=0x8000 prot=3 committed=0x4160000
+THREAD_NAME slot=17 name=Background Job.
+THREAD_START slot=18 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a00000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760a00000 len=0x8000 prot=3 committed=0x4170000
+THREAD_NAME slot=18 name=Background Job.
+THREAD_START slot=19 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a10000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760a10000 len=0x8000 prot=3 committed=0x4180000
+THREAD_NAME slot=19 name=Background Job.
+THREAD_START slot=20 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a20000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760a20000 len=0x8000 prot=3 committed=0x4190000
+THREAD_NAME slot=20 name=Background Job.
+THREAD_START slot=21 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a30000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760a30000 len=0x8000 prot=3 committed=0x41a0000
+THREAD_NAME slot=21 name=Background Job.
+THREAD_START slot=22 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a40000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x760a40000 len=0x10000 prot=3 committed=0x41b0000
+THREAD_NAME slot=22 name=BatchDeleteObje
+THREAD_START slot=23 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a60000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x760a60000 len=0x10000 prot=3 committed=0x41c0000
+THREAD_NAME slot=23 name=Loading.AsyncRe
+UNITY_JNI_REGISTER class=com/unity3d/player/ReflectionHelper count=4
+UNITY_JNI_CLASS_REQUIRED android.view.View$OnLayoutChangeListener
+UNITY_JNI_STUB_CLASS android/view/View$OnLayoutChangeListener
+UNITY_JNI_ARRAY type=L len=1 count=4 bytes=32
+JAVA_PROXY_NEW ptr=0x40cff010 first=android/view/View$OnLayoutChangeListener count=1
+UNITY_JNI_STUB_MEMBER android/view/ContextThemeWrapper getResources ()Landroid/content/res/Resources;
+UNITY_JNI_STUB_CLASS android/content/res/Resources
+UNITY_JNI_STUB_MEMBER android/content/res/Resources getIdentifier (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+UNITY_JNI_DEFAULT slot=49 CallIntMethod unity_call_va=0x10cadf4
+UNITY_JNI_STUB_MEMBER android/content/Context DISPLAY_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context DISPLAY_SERVICE "display"
+UNITY_JNI_STUB_MEMBER android/content/Context getSystemService (Ljava/lang/String;)Ljava/lang/Object;
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "display"
+UNITY_JNI_STUB_CLASS java/lang/Object
+UNITY_JNI_CLASS_REQUIRED android.hardware.display.DisplayManager
+UNITY_JNI_STUB_CLASS android/hardware/display/DisplayManager
+UNITY_JNI_STUB_MEMBER android/hardware/display/DisplayManager getDisplay (I)Landroid/view/Display;
+UNITY_JNI_STUB_CLASS android/view/Display
+UNITY_JNI_STUB_MEMBER android/view/Display getDisplayId ()I
+UNITY_JNI_DEFAULT slot=49 CallIntMethod unity_call_va=0x10cadf4
+UNITY_JNI_STUB_MEMBER android/view/Display getRotation ()I
+UNITY_JNI_STUB_MEMBER android/view/Display getWidth ()I
+UNITY_JNI_STUB_MEMBER android/view/Display getHeight ()I
+UNITY_JNI_STUB_MEMBER android/content/Context WINDOW_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context WINDOW_SERVICE "window"
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "window"
+UNITY_JNI_CLASS_REQUIRED android.view.WindowManager
+UNITY_JNI_STUB_CLASS android/view/WindowManager
+UNITY_JNI_STUB_MEMBER android/view/WindowManager getMaximumWindowMetrics ()Landroid/view/WindowMetrics;
+UNITY_JNI_STUB_CLASS android/view/WindowMetrics
+UNITY_JNI_STUB_MEMBER android/view/WindowMetrics getBounds ()Landroid/graphics/Rect;
+UNITY_JNI_STUB_CLASS android/graphics/Rect
+UNITY_JNI_STUB_MEMBER android/graphics/Rect width ()I
+UNITY_JNI_STUB_MEMBER android/graphics/Rect height ()I
+UNITY_JNI_STUB_MEMBER android/content/Context getResources ()Landroid/content/res/Resources;
+UNITY_JNI_STUB_MEMBER android/content/res/Resources getConfiguration ()Landroid/content/res/Configuration;
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration densityDpi I
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_STUB_MEMBER android/view/Display getRefreshRate ()F
+UNITY_JNI_STUB_MEMBER android/view/Display isWideColorGamut ()Z
+UNITY_JNI_STUB_MEMBER android/view/Display getAppVsyncOffsetNanos ()J
+UNITY_JNI_DEFAULT slot=52 CallLongMethod unity_call_va=0x10cf334
+UNITY_JNI_STUB_MEMBER android/view/Display getPresentationDeadlineNanos ()J
+UNITY_JNI_DEFAULT slot=52 CallLongMethod unity_call_va=0x10cf334
+UNITY_JNI_STUB_MEMBER android/view/Display isHdr ()Z
+UNITY_JNI_DEFAULT slot=49 CallIntMethod unity_call_va=0x10cadf4
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_DEFAULT slot=52 CallLongMethod unity_call_va=0x10cf334
+FILE_STAT path=assets/bin/Data/data.unity3d errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/globalgamemanagers.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/globalgamemanagers.res errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/globalgamemanagers.resS errno=2
+UNITY_JNI_ARRAY type=B len=20 count=5 bytes=52
+UNITY_JNI_STUB_MEMBER java/lang/String <init> ([BLjava/lang/String;)V
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10eb614
+UNITY_JNI_CLASS_REQUIRED android.net.Uri
+UNITY_JNI_STUB_CLASS android/net/Uri
+UNITY_JNI_STUB_MEMBER android/net/Uri encode (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_CLASS_REQUIRED java.lang.ClassCastException
+UNITY_JNI_STUB_CLASS java/lang/ClassCastException
+ALOG I Unity: Company Name: Blukulélé
+ALOG I Unity: Product Name: Gambonanza
+UNITY_JNI_ARRAY type=B len=30 count=6 bytes=82
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10eb614
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putInt ""
+UNITY_JNI_ARRAY type=B len=31 count=7 bytes=113
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10eb614
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putInt ""
+UNITY_JNI_ARRAY type=B len=29 count=8 bytes=142
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putInt ""
+UNITY_JNI_STUB_MEMBER android/view/Display getSupportedModes ()[Landroid/view/Display$Mode;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ccfc0
+UNITY_JNI_CLASS_REQUIRED android.hardware.display.DisplayManager$DisplayListener
+UNITY_JNI_STUB_CLASS android/hardware/display/DisplayManager$DisplayListener
+UNITY_JNI_ARRAY type=L len=1 count=9 bytes=150
+JAVA_PROXY_NEW ptr=0x50044570 first=android/hardware/display/DisplayManager$DisplayListener count=1
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "display"
+UNITY_JNI_STUB_MEMBER android/hardware/display/DisplayManager registerDisplayListener (Landroid/hardware/display/DisplayManager$DisplayListener;Landroid/os/Handler;)V
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageManager hasSystemFeature (Ljava/lang/String;)Z
+UNITY_JNI_STUB_MEMBER android/app/Activity getRequestedOrientation ()I
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_REVERSE_PORTRAIT I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_REVERSE_PORTRAIT -> 9
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_LANDSCAPE I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE -> 0
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_REVERSE_LANDSCAPE I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_REVERSE_LANDSCAPE -> 8
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_FULL_USER I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_FULL_USER -> 13
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_USER_PORTRAIT I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_USER_PORTRAIT -> 12
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_USER_LANDSCAPE I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_USER_LANDSCAPE -> 11
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_FULL_SENSOR I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR -> 10
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_SENSOR_PORTRAIT I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT -> 7
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_SENSOR_LANDSCAPE I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE -> 6
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_SENSOR I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_SENSOR -> 4
+FILE_OPENDIR path=/switch/gambonanza/game.apk/assets/bin/Data/UnitySubsystems errno=2
+DLOPEN_FAIL name=libvulkan.so reason=unknown
+EGL_GET_DISPLAY result=0x8d98d020
+EGL_INITIALIZE ok=1 version=-1.-1 error=0x0
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_CREATE_CONTEXT result=0x8db950e0 share=0x0 error=0x0
+MMAP_RESERVE addr=0x7a0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xa0000000
+MUNMAP_GHOST addr=0x7b0000000 len=0xffff000
+MADVISE_RESERVED addr=0x7a0000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x7a0000000 len=0x1000000 prot=3 committed=0x51c0000
+MMAP_RESERVE addr=0x3f0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xb0000000
+MUNMAP_GHOST addr=0x400000000 len=0xffff000
+MADVISE_RESERVED addr=0x3f0000000 len=0x1000 advice=0
+MPROTECT_RESERVED addr=0x3f0000000 len=0x1000 prot=3 committed=0x51d0000
+MADVISE_RESERVED addr=0x3f0001000 len=0x801000 advice=0
+MPROTECT_RESERVED addr=0x3f0001000 len=0x801000 prot=3 committed=0x59d0000
+EGL_GET_DISPLAY result=0x8d98d020
+EGL_INITIALIZE ok=1 version=-1.-1 error=0x0
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_GET_DISPLAY result=0x8d98d020
+EGL_INITIALIZE ok=1 version=-1.-1 error=0x0
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_CHOOSE_CONFIG ok=1 count=3 want_depth=-1 want_stencil=-1 forced_stencil=1
+EGL_GET_DISPLAY result=0x8d98d020
+NATIVE_WINDOW_SIZE 1280x720 asked=width
+NATIVE_WINDOW_SIZE 1280x720 asked=height
+NATIVE_WINDOW_GEOMETRY 0x0 format=0
+EGL_WINDOW_SURFACE result=0x8dbbd370 window=0xecb73e740 size=0x0 error=0x0
+EGL_WINDOW_CONFIG rgba=8888 depth=0 stencil=8 samples=0
+EGL_QUERY_SURFACE surface=0x8dbbd370 width=1280 ok=1
+EGL_QUERY_SURFACE surface=0x8dbbd370 height=720 ok=1
+NATIVE_WINDOW_SIZE 1280x720 asked=width
+NATIVE_WINDOW_SIZE 1280x720 asked=height
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_UNSPECIFIED I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED -> -1
+UNITY_JNI_STUB_MEMBER android/app/Activity setRequestedOrientation (I)V
+NATIVE_WINDOW_SIZE 1280x720 asked=width
+NATIVE_WINDOW_SIZE 1280x720 asked=height
+EGL_QUERY_SURFACE surface=0x8dbbd370 width=1280 ok=1
+EGL_QUERY_SURFACE surface=0x8dbbd370 height=720 ok=1
+EGL_CREATE_CONTEXT result=0x8c716ca0 share=0x0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+DLOPEN_PROVIDER name=libGLESv2.so
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+THREAD_START slot=24 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760a80000 len=0x40000 advice=0
+MPROTECT_RESERVED addr=0x760a80000 len=0x40000 prot=3 committed=0x5a10000
+THREAD_NAME slot=24 name=UnityGfxDeviceW
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+EGL_MAKE_CURRENT ok=1 draw=0x8dbbd370 ctx=0x8c716ca0 error=0x0
+UNITY_JNI_STUB_TEXT java/lang/ClassLoader.findLibrary "libswappywrapper"
+UNITY_JNI_FIND_LIBRARY libswappywrapper -> libswappywrapper.so
+UNITY_JNI_ARRAY type=B len=16 count=10 bytes=166
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService loadLibrary (Ljava/lang/String;)Z
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_TEXT java/lang/ClassLoader.findLibrary "swappywrapper"
+UNITY_JNI_FIND_LIBRARY swappywrapper -> libswappywrapper.so
+UNITY_JNI_ARRAY type=B len=13 count=11 bytes=179
+RUNTIME_CALL NewObject unsupported
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+MODULE_MAPPED libc++_shared.so base=0x9fb938000 bytes=0x14f000 relocations=4258
+MODULE_INIT libc++_shared.so init=0 array=3
+SYSPROP_MISS name=ro.arch
+MODULE_INIT_DONE libc++_shared.so
+MODULE_MAPPED libswappywrapper.so base=0x3286a8000 bytes=0x69000 relocations=700
+MODULE_INIT libswappywrapper.so init=0 array=2
+MODULE_INIT_DONE libswappywrapper.so
+DLOPEN_MODULE name=libswappywrapper
+ALOG I SwappyWrapper: SwappyWrapperInit() succeeded. Build: Tue Dec  1 11:03:16 2026
+DLOPEN_PROVIDER name=libandroid.so
+UNITY_JNI_STUB_INT android/os/Build$VERSION.SDK_INT -> 33
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION PREVIEW_SDK_INT I
+UNITY_JNI_STUB_INT android/os/Build$VERSION.PREVIEW_SDK_INT -> 0
+UNITY_JNI_CLASS_REQUIRED android/app/NativeActivity
+UNITY_JNI_STUB_CLASS android/app/NativeActivity
+UNITY_JNI_STUB_MEMBER android/app/NativeActivity getWindowManager ()Landroid/view/WindowManager;
+UNITY_JNI_STUB_MEMBER android/view/WindowManager getDefaultDisplay ()Landroid/view/Display;
+RUNTIME_CALL JNI.GetJavaVM
+UNITY_JNI_STUB_STRING android/os/Build MANUFACTURER "Nintendo"
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_STRING android/os/Build MODEL "Switch"
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_MEMBER android/os/Build DISPLAY Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build DISPLAY ""
+RUNTIME_CALL JNI.GetStringUTFChars (further calls not logged)
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+THREAD_START slot=25 entry=0x3286c1124
+DLOPEN_PROVIDER name=libEGL.so
+THREAD_NAME slot=25 name=Filter0
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity default resources.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity default resources.res errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity default resources.resS errno=2
+UNITY_JNI_STUB_MEMBER android/content/Context AUDIO_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context AUDIO_SERVICE "audio"
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "audio"
+UNITY_JNI_CLASS_REQUIRED android.media.AudioManager
+UNITY_JNI_STUB_CLASS android/media/AudioManager
+UNITY_JNI_STUB_MEMBER android/media/AudioManager GET_DEVICES_OUTPUTS I
+UNITY_JNI_DEFAULT slot=150 GetStaticIntField unity_call_va=0x10d8200
+UNITY_JNI_STUB_MEMBER android/media/AudioManager getDevices (I)[Landroid/media/AudioDeviceInfo;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ccfc0
+UNITY_JNI_STUB_MEMBER android/media/AudioManager PROPERTY_OUTPUT_FRAMES_PER_BUFFER Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/media/AudioManager PROPERTY_OUTPUT_FRAMES_PER_BUFFER "android.media.property.OUTPUT_FRAMES_PER_BUFFER"
+UNITY_JNI_STUB_MEMBER android/media/AudioManager getProperty (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_TEXT android/media/AudioManager.getProperty "android.media.property.OUTPUT_FRAMES_PER_BUFFER"
+UNITY_JNI_CLASS_REQUIRED java.lang.Integer
+UNITY_JNI_STUB_CLASS java/lang/Integer
+UNITY_JNI_STUB_MEMBER java/lang/Integer parseInt (Ljava/lang/String;)I
+UNITY_JNI_PARSE parseInt "256" -> 256
+UNITY_JNI_STUB_MEMBER android/content/Context checkCallingOrSelfPermission (Ljava/lang/String;)I
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageManager PERMISSION_GRANTED I
+UNITY_JNI_DEFAULT slot=150 GetStaticIntField unity_call_va=0x10d1200
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_STUB_MEMBER java/lang/Object clearHFPStat ()V
+UNITY_JNI_STUB_MEMBER android/media/AudioManager PROPERTY_OUTPUT_SAMPLE_RATE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/media/AudioManager PROPERTY_OUTPUT_SAMPLE_RATE "android.media.property.OUTPUT_SAMPLE_RATE"
+UNITY_JNI_STUB_TEXT android/media/AudioManager.getProperty "android.media.property.OUTPUT_SAMPLE_RATE"
+UNITY_JNI_PARSE parseInt "48000" -> 48000
+UNITY_JNI_STUB_TEXT android/media/AudioManager.getProperty "android.media.property.OUTPUT_FRAMES_PER_BUFFER"
+UNITY_JNI_PARSE parseInt "256" -> 256
+DLOPEN_PROVIDER name=libaaudio.so
+AAUDIO_OPEN dir=0 rate=24000 ch=2 fmt=2 fpc=512 data=1
+UNITY_JNI_CLASS_REQUIRED org.fmod.FmodAndroidAudioManager
+UNITY_JNI_STUB_CLASS org/fmod/FmodAndroidAudioManager
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager getInstance ()Lorg/fmod/FmodAndroidAudioManager;
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager setUseBluetooth (Z)V
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager startBluetoothSco ()V
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager stopBluetoothSco ()V
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager isBluetoothScoConnected ()Z
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager isInputSampleRateAvailable (I)Z
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager isBuiltinInputDeviceAvailable ()Z
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager isBluetoothInputDeviceAvailable ()Z
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager getBluetoothInputDeviceId ()I
+UNITY_JNI_STUB_MEMBER org/fmod/FmodAndroidAudioManager isBuiltinSpeakerDevice (I)Z
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acee8
+THREAD_START slot=26 unity_off=0x1167c50
+THREAD_NAME slot=26 name=FMOD Android AA
+AAUDIO_START rate=48000 ch=2 fmt=2 fpc=512
+THREAD_START slot=27 entry=0xecaf1be60
+THREAD_START slot=28 unity_off=0x1167c50
+THREAD_NAME slot=28 name=FMOD stream thr
+MADVISE_RESERVED addr=0x41000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x41000000 len=0x1000000 prot=3 committed=0x6a10000
+MMAP addr=0xaabad000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xd34000
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/globalgamemanagers.assets.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/globalgamemanagers.assets.res errno=2
+MMAP_RESERVE addr=0x830000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xc0000000
+MUNMAP_GHOST addr=0x840000000 len=0xffff000
+MADVISE_RESERVED addr=0x830000000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0x830000000 len=0x200000 prot=3 committed=0x6c10000
+MMAP_RESERVE addr=0xb50000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xd0000000
+MUNMAP_GHOST addr=0xb60000000 len=0xffff000
+MADVISE_RESERVED addr=0xb50000000 len=0x1000 advice=0
+MPROTECT_RESERVED addr=0xb50000000 len=0x1000 prot=3 committed=0x6c20000
+MADVISE_RESERVED addr=0xb50001000 len=0x1001000 advice=0
+MPROTECT_RESERVED addr=0xb50001000 len=0x1001000 prot=3 committed=0x7c20000
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity_builtin_extra.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity_builtin_extra.res errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/Resources/unity_builtin_extra.resS errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/PerformanceReporting errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046 errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046 errno=2
+FILE_WRITE_DISCARDED path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046
+FILE_FOPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/PerformanceReporting/active_report mode=rb ok=0 errno=2
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper getConstructorID (Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Constructor;
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper getMethodID (Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/reflect/Method;
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper getFieldID (Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/reflect/Field;
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper getFieldSignature (Ljava/lang/reflect/Field;)Ljava/lang/String;
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper newProxyInstance (Lcom/unity3d/player/UnityPlayer;JLjava/lang/Class;)Ljava/lang/Object;
+UNITY_JNI_STUB_MEMBER com/unity3d/player/ReflectionHelper createInvocationError (JZ)Ljava/lang/Object;
+UNITY_JNI_CLASS_REQUIRED java/lang/reflect/Field
+UNITY_JNI_STUB_CLASS java/lang/reflect/Field
+UNITY_JNI_STUB_MEMBER java/lang/reflect/Field getDeclaringClass ()Ljava/lang/Class;
+UNITY_JNI_DEFAULT slot=163 NewString unity_call_va=0x512de0
+UNITY_JNI_DEFAULT slot=163 NewString unity_call_va=0x512de0
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+UNITY_JNI_STUB_STRING com/unity3d/player/ReflectionHelper getFieldSignature ""
+RUNTIME_CALL JNI.GetStringUTFLength
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayer currentActivity 
+RUNTIME_CALL GetStaticObjectField unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+UNITY_JNI_CLASS_REQUIRED com/google/android/play/core/review/ReviewManagerFactory
+UNITY_JNI_STUB_CLASS com/google/android/play/core/review/ReviewManagerFactory
+UNITY_JNI_DEFAULT slot=163 NewString unity_call_va=0x512de0
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+UNITY_JNI_DEFAULT slot=7 FromReflectedMethod
+UNITY_JNI_CLASS_REQUIRED com/google/android/gms/games/PlayGames
+UNITY_JNI_STUB_CLASS com/google/android/gms/games/PlayGames
+UNITY_JNI_CLASS_REQUIRED com/google/android/gms/games/PlayGamesSdk
+UNITY_JNI_STUB_CLASS com/google/android/gms/games/PlayGamesSdk
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+UNITY_JNI_STUB_STRING com/unity3d/player/ReflectionHelper getFieldSignature ""
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL GetStaticObjectField unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_DEFAULT slot=7 FromReflectedMethod
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_STUB_STRING com/unity3d/player/ReflectionHelper getFieldSignature ""
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL GetStaticObjectField unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_DEFAULT slot=7 FromReflectedMethod
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getPackageInfo "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageInfo getLongVersionCode ()J
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageManager getInstallerPackageName (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getInstallerPackageName "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_STRING android/content/pm/PackageManager getInstallerPackageName ""
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getInstallerPackageName "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_STRING android/content/pm/PackageManager getInstallerPackageName ""
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_ARRAY type=B len=18 count=12 bytes=197
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences getString (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+UNITY_JNI_ARRAY type=B len=18 count=13 bytes=215
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_ARRAY type=B len=32 count=14 bytes=247
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences$Editor putString (Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+SYSPROP_MISS name=ro.product.cpu.abi2
+UNITY_JNI_STUB_MEMBER android/os/Build TAGS Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build TAGS "release-keys"
+FILE_FOPEN path=/system/app/Superuser.apk mode=rb ok=0 errno=2
+UNITY_JNI_STUB_MEMBER android/os/Build DEVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build DEVICE "nx"
+UNITY_JNI_STUB_MEMBER android/content/Context SENSOR_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context SENSOR_SERVICE ""
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService ""
+UNITY_JNI_CLASS_REQUIRED android.hardware.SensorManager
+UNITY_JNI_STUB_CLASS android/hardware/SensorManager
+UNITY_JNI_CLASS_REQUIRED android.hardware.Sensor
+UNITY_JNI_STUB_CLASS android/hardware/Sensor
+UNITY_JNI_STUB_MEMBER android/hardware/Sensor TYPE_ACCELEROMETER I
+UNITY_JNI_STUB_MEMBER android/hardware/SensorManager getDefaultSensor (I)Landroid/hardware/Sensor;
+UNITY_JNI_DEFAULT slot=17 ExceptionClear unity_call_va=0x10e9ecc
+UNITY_JNI_STUB_MEMBER android/content/Context VIBRATOR_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context VIBRATOR_SERVICE "vibrator"
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "vibrator"
+UNITY_JNI_CLASS_REQUIRED android.os.Vibrator
+UNITY_JNI_STUB_CLASS android/os/Vibrator
+UNITY_JNI_STUB_MEMBER android/os/Vibrator hasVibrator ()Z
+UNITY_JNI_CLASS_REQUIRED java.util.Locale
+UNITY_JNI_STUB_CLASS java/util/Locale
+UNITY_JNI_STUB_MEMBER java/util/Locale getDefault ()Ljava/util/Locale;
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10cedf0
+UNITY_JNI_STUB_MEMBER java/util/Locale getLanguage ()Ljava/lang/String;
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10cedf0
+UNITY_JNI_STUB_MEMBER java/util/Locale getCountry ()Ljava/lang/String;
+UNITY_JNI_DEFAULT slot=17 ExceptionClear unity_call_va=0x10e9ecc
+UNITY_JNI_STUB_MEMBER android/os/Build ID Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build ID ""
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION INCREMENTAL Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build$VERSION INCREMENTAL "1"
+ALOG E Unity: NullReferenceException: Object reference not set to an instance of an object.
+
+
+
+UNITY_JNI_ARRAY type=B len=98 count=15 bytes=345
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService getNetworkProxySettings (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_STRING com/unity3d/player/UnityPlayerForActivityOrService getNetworkProxySettings ""
+UNITY_JNI_STUB_MEMBER java/lang/String getBytes (Ljava/lang/String;)[B
+UNITY_JNI_STUB_TEXT java/lang/String.getBytes "UTF-8"
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ceed4
+ALOG E Unity: Downloads failed. Please report a bug to Unity.
+
+UNITY_JNI_ARRAY type=L len=1 count=16 bytes=353
+JAVA_PROXY_NEW ptr=0x500962d0 first=java/lang/Runnable count=1
+UNITY_JNI_DEFAULT slot=226 NewWeakGlobalRef unity_call_va=0x10eac80
+MMAP addr=0xac37b000 len=0x40000 prot=3 flags=0x22 fd=-1 total=0xd74000
+UNITY_JNI_STUB_MEMBER android/content/Context POWER_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context POWER_SERVICE ""
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService ""
+UNITY_JNI_CLASS_REQUIRED android.os.PowerManager
+UNITY_JNI_STUB_CLASS android/os/PowerManager
+UNITY_JNI_STUB_MEMBER android/os/PowerManager isSustainedPerformanceModeSupported ()Z
+UNITY_JNI_DEFAULT slot=17 ExceptionClear unity_call_va=0x10e9ecc
+UNITY_JNI_ARRAY type=I len=2 count=17 bytes=361
+UNITY_JNI_CLASS_REQUIRED android.hardware.input.InputManager$InputDeviceListener
+UNITY_JNI_STUB_CLASS android/hardware/input/InputManager$InputDeviceListener
+UNITY_JNI_ARRAY type=L len=1 count=18 bytes=369
+JAVA_PROXY_NEW ptr=0x50096490 first=android/hardware/input/InputManager$InputDeviceListener count=1
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService "input"
+UNITY_JNI_CLASS_REQUIRED android.os.Looper
+UNITY_JNI_STUB_CLASS android/os/Looper
+UNITY_JNI_STUB_MEMBER android/os/Looper getMainLooper ()Landroid/os/Looper;
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10cedf0
+UNITY_JNI_CLASS_REQUIRED android.os.Handler
+UNITY_JNI_STUB_CLASS android/os/Handler
+UNITY_JNI_STUB_MEMBER android/os/Handler <init> (Landroid/os/Looper;)V
+JAVA_HANDLER_NEW callback=none
+UNITY_JNI_CLASS_REQUIRED android.hardware.input.InputManager
+UNITY_JNI_STUB_CLASS android/hardware/input/InputManager
+UNITY_JNI_STUB_MEMBER android/hardware/input/InputManager registerInputDeviceListener (Landroid/hardware/input/InputManager$InputDeviceListener;Landroid/os/Handler;)V
+UNITY_JNI_ARRAY type=I len=2 count=19 bytes=377
+UNITY_JNI_STUB_MEMBER java/lang/String <init> ()V
+RUNTIME_CALL NewObject unsupported
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_MEMBER android/view/InputDevice getMotionRanges ()Ljava/util/List;
+UNITY_JNI_CLASS_REQUIRED java.util.List
+UNITY_JNI_STUB_CLASS java/util/List
+UNITY_JNI_STUB_MEMBER java/util/List iterator ()Ljava/util/Iterator;
+UNITY_JNI_STUB_MEMBER java/util/Iterator next ()Ljava/lang/Object;
+UNITY_JNI_CLASS_REQUIRED android.view.InputDevice$MotionRange
+UNITY_JNI_STUB_CLASS android/view/InputDevice$MotionRange
+UNITY_JNI_STUB_MEMBER android/view/InputDevice$MotionRange getSource ()I
+UNITY_JNI_STUB_MEMBER android/view/InputDevice$MotionRange getAxis ()I
+RUNTIME_CALL JNI.ReleaseStringUTFChars (further calls not logged)
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService getLaunchURL ()Ljava/lang/String;
+UNITY_JNI_STUB_STRING com/unity3d/player/UnityPlayerForActivityOrService getLaunchURL ""
+UNITY_JNI_STUB_TEXT java/lang/String.getBytes "UTF-8"
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ceed4
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration colorMode I
+UNITY_JNI_STUB_INT android/content/res/Configuration.colorMode -> 5
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration fontScale F
+UNITY_JNI_STUB_INT android/content/res/Configuration.fontScale -> 1
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration fontWeightAdjustment I
+UNITY_JNI_DEFAULT slot=100 GetIntField unity_call_va=0x10d1bf8
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration keyboard I
+UNITY_JNI_STUB_INT android/content/res/Configuration.keyboard -> 1
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration hardKeyboardHidden I
+UNITY_JNI_STUB_INT android/content/res/Configuration.hardKeyboardHidden -> 2
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration keyboardHidden I
+UNITY_JNI_STUB_INT android/content/res/Configuration.keyboardHidden -> 1
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration mcc I
+UNITY_JNI_DEFAULT slot=100 GetIntField unity_call_va=0x10d1fa8
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration mnc I
+UNITY_JNI_DEFAULT slot=100 GetIntField unity_call_va=0x10d2094
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration navigation I
+UNITY_JNI_STUB_INT android/content/res/Configuration.navigation -> 1
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration navigationHidden I
+UNITY_JNI_STUB_INT android/content/res/Configuration.navigationHidden -> 2
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration orientation I
+UNITY_JNI_STUB_INT android/content/res/Configuration.orientation -> 2
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration screenHeightDp I
+UNITY_JNI_STUB_INT android/content/res/Configuration.screenHeightDp -> 486
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration screenWidthDp I
+UNITY_JNI_STUB_INT android/content/res/Configuration.screenWidthDp -> 864
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration smallestScreenWidthDp I
+UNITY_JNI_STUB_INT android/content/res/Configuration.smallestScreenWidthDp -> 486
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration screenLayout I
+UNITY_JNI_STUB_INT android/content/res/Configuration.screenLayout -> 19
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration touchscreen I
+UNITY_JNI_STUB_INT android/content/res/Configuration.touchscreen -> 3
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration uiMode I
+UNITY_JNI_STUB_INT android/content/res/Configuration.uiMode -> 17
+UNITY_JNI_STUB_MEMBER android/content/res/Configuration getLocales ()Landroid/os/LocaleList;
+UNITY_JNI_STUB_CLASS android/os/LocaleList
+UNITY_JNI_STUB_MEMBER android/os/LocaleList get (I)Ljava/util/Locale;
+UNITY_JNI_STUB_STRING java/util/Locale getCountry "FR"
+UNITY_JNI_STUB_STRING java/util/Locale getLanguage "fr"
+UNITY_PLAYER_FRAME_RETURN n=1 keep=1 swaps=0
+UNITY_PLAYER_FRAME_ENTER n=1
+EGL_MAKE_CURRENT ok=1 draw=0x0 ctx=0x0 error=0x0
+NATIVE_WINDOW_GEOMETRY 0x0 format=0
+EGL_WINDOW_SURFACE result=0x8dd291a0 window=0xecb73e740 size=0x0 error=0x0
+EGL_WINDOW_CONFIG rgba=8888 depth=0 stencil=8 samples=0
+EGL_QUERY_SURFACE surface=0x8dd291a0 width=1280 ok=1
+EGL_QUERY_SURFACE surface=0x8dd291a0 height=720 ok=1
+EGL_QUERY_SURFACE surface=0x8dd291a0 width=1280 ok=1
+EGL_QUERY_SURFACE surface=0x8dd291a0 height=720 ok=1
+UNITY_JNI_STUB_MEMBER android/content/Context MEDIA_ROUTER_SERVICE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/Context MEDIA_ROUTER_SERVICE ""
+UNITY_JNI_STUB_TEXT android/content/Context.getSystemService ""
+UNITY_JNI_CLASS_REQUIRED android.media.MediaRouter
+UNITY_JNI_STUB_CLASS android/media/MediaRouter
+UNITY_JNI_STUB_MEMBER android/media/MediaRouter ROUTE_TYPE_LIVE_VIDEO I
+UNITY_JNI_STUB_MEMBER android/media/MediaRouter getSelectedRoute (I)Landroid/media/MediaRouter$RouteInfo;
+UNITY_JNI_STUB_CLASS android/media/MediaRouter$RouteInfo
+UNITY_JNI_STUB_MEMBER android/media/MediaRouter$RouteInfo getPresentationDisplay ()Landroid/view/Display;
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+UNITY_JNI_STUB_INT android/content/res/Configuration.densityDpi -> 237
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService startActivityIndicator (I)V
+THREAD_START slot=29 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760b00000 len=0x40000 advice=0
+MPROTECT_RESERVED addr=0x760b00000 len=0x40000 prot=3 committed=0x7c60000
+THREAD_NAME slot=29 name=Loading.Preload
+MMAP_RESERVE addr=0x8b0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xe0000000
+MUNMAP_GHOST addr=0x8c0000000 len=0xffff000
+MADVISE_RESERVED addr=0x8b0000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x8b0000000 len=0x400000 prot=3 committed=0x8060000
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/sharedassets0.assets.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/sharedassets0.assets.res errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.resG.split0 errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.res.split0 errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.res errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.resS.split0 errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/level0.resS errno=2
+MADVISE_RESERVED addr=0xa60100000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0xa60100000 len=0x200000 prot=3 committed=0x8260000
+MADVISE_RESERVED addr=0xa60300000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0xa60300000 len=0x200000 prot=3 committed=0x8460000
+MADVISE_RESERVED addr=0xa60000000 len=0x100000 advice=4
+MPROTECT_RESERVED addr=0xa60000000 len=0x100000 prot=0 committed=0x8460000
+MMAP_RESERVE addr=0x2a0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0xf0000000
+MUNMAP_GHOST addr=0x2b0000000 len=0xffff000
+MADVISE_RESERVED addr=0x2a0000000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0x2a0000000 len=0x200000 prot=3 committed=0x8660000
+MMAP addr=0xae60e000 len=0x52000 prot=3 flags=0x22 fd=-1 total=0xdc6000
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService hideSoftInput ()V
+UNITY_JNI_ARRAY type=B len=24 count=20 bytes=401
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences contains (Ljava/lang/String;)Z
+UNITY_JNI_ARRAY type=B len=29 count=21 bytes=430
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_ARRAY type=B len=29 count=22 bytes=459
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_ARRAY type=B len=36 count=23 bytes=495
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+UNITY_JNI_ARRAY type=B len=29 count=24 bytes=524
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+RUNTIME_CALL NewObject unsupported (further calls not logged)
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+UNITY_JNI_STUB_MEMBER android/content/Context getContentResolver ()Landroid/content/ContentResolver;
+UNITY_JNI_STUB_CLASS android/content/ContentResolver
+UNITY_JNI_CLASS_REQUIRED android.provider.Settings$Secure
+UNITY_JNI_STUB_CLASS android/provider/Settings$Secure
+UNITY_JNI_STUB_MEMBER android/provider/Settings$Secure ANDROID_ID Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/provider/Settings$Secure ANDROID_ID ""
+UNITY_JNI_STUB_MEMBER android/provider/Settings$Secure getString (Landroid/content/ContentResolver;Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/provider/Settings$Secure getString ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/ArchivedEvents errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046 errno=2
+FILE_STAT path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046 errno=2
+FILE_WRITE_DISCARDED path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046
+THREAD_START slot=30 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x760b80000 len=0x8000 advice=0
+MPROTECT_RESERVED addr=0x760b80000 len=0x8000 prot=3 committed=0x8670000
+THREAD_NAME slot=30 name=CloudJob.Worker
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_STUB_STRING com/unity3d/player/ReflectionHelper getFieldSignature ""
+RUNTIME_CALL JNI.GetStringUTFLength
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION SDK_INT 
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/config flags=0x0 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/resources.assets.resG errno=2
+FILE_STAT path=/switch/gambonanza/game.apk/assets/bin/Data/resources.assets.res errno=2
+FILE_STAT path=/data/local/tmp/CASESENSITIVETESTec1a4ad4f3e4483887c897f6c4df27df errno=2
+FILE_STAT path=/data/local/tmp errno=2
+FILE_STAT path=/usr/share/zoneinfo/<CET>-01:00:00 errno=19
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT host_bridge
+UNITY_JNI_STUB_MEMBER java/util/Locale toLanguageTag ()Ljava/lang/String;
+UNITY_JNI_STUB_STRING java/util/Locale toLanguageTag "fr-FR"
+ALOG I IL2CPP: Locale fr-FR
+ALOG I Unity: Odin Serializer ArchitectureInfo initialization with defaults (all unaligned read/writes disabled).
+
+ALOG I Unity: Odin Serializer detected non-white-listed runtime platform Android; disabling all unaligned memory read/writes.
+
+ALOG I Unity: <color=#0099bc><b>DOTWEEN ► </b></color>DOTween initialization (useSafeMode: True, recycling: OFF, logBehaviour: Verbose)
+
+MMAP addr=0xae6b6000 len=0x5d000 prot=3 flags=0x22 fd=-1 total=0xe23000
+RUNTIME_CALL CallStaticObjectMethodA unsupported
+UNITY_JNI_STUB_STRING com/unity3d/player/ReflectionHelper getFieldSignature ""
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL GetStaticObjectField unsupported
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getInstallerPackageName "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_STRING android/content/pm/PackageManager getInstallerPackageName ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/Unity/8ceb6303-214a-4be6-aa58-7ec0bd980046/Analytics/values flags=0x0 fd=-1 errno=2
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_STRING android/net/Uri encode ""
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putString ""
+SYSPROP_MISS name=ro.product.cpu.abi2
+ALOG E Unity: NullReferenceException: Object reference not set to an instance of an object.
+
+
+

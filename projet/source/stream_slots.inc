@@ -1,0 +1,1 @@
+static const uint32_t stream_slots[] = {0x1531940, 0x1530370, 0x1531d20, 0x1531d30, 0x1531a20};

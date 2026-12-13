@@ -1,0 +1,45 @@
+{
+  "libmain.so": {
+    "self": 0,
+    "dependency": 0,
+    "host": 12,
+    "still_pending": {},
+    "named_slots": 12
+  },
+  "libunity.so": {
+    "self": 1,
+    "dependency": 0,
+    "host": 354,
+    "weak_null": 2,
+    "still_pending": {},
+    "named_slots": 357
+  },
+  "libil2cpp.so": {
+    "self": 2292,
+    "dependency": 0,
+    "host": 292,
+    "still_pending": {},
+    "named_slots": 2584
+  },
+  "lib_burst_generated.so": {
+    "self": 162,
+    "dependency": 0,
+    "host": 4,
+    "still_pending": {},
+    "named_slots": 166
+  },
+  "libc++_shared.so": {
+    "self": 2508,
+    "dependency": 0,
+    "host": 163,
+    "still_pending": {},
+    "named_slots": 2671
+  },
+  "libswappywrapper.so": {
+    "self": 419,
+    "dependency": 71,
+    "host": 45,
+    "still_pending": {},
+    "named_slots": 535
+  }
+}

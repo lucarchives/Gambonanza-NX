@@ -1,0 +1,602 @@
+Gambonanza NX 1.0.0
+LOG_MODE quiet (written on exit, HOME or crash)
+BOOT_MS stage=start ms=0
+CPU_BOOST fastload=0x0
+UNIX_PATHS chdir=0 stat=1
+GC enabled (signals at safe points)
+DISPLAY_PROBE skipped (hold L to run it)
+SYS_FILES cores=3 total_mb=3189 free_mb=2391
+BOOT_MS stage=inspect ms=333
+bytes=86891020 sha256=cbc7d2bbda4365407928c019d3fa0aeaed4ba9c11c4d8fbd385d25c161308db3
+APK_MATCH
+BOOT_MS stage=apk_check ms=3569
+DEPENDENCY_BATCH module=libmain.so unique=0 slots=0
+ELF_NEEDED module=libmain.so library=liblog.so
+ELF_NEEDED module=libmain.so library=libm.so
+ELF_NEEDED module=libmain.so library=libdl.so
+ELF_NEEDED module=libmain.so library=libc.so
+DEPENDENCY_BATCH module=libunity.so unique=0 slots=0
+ELF_NEEDED module=libunity.so library=libmain.so
+ELF_NEEDED module=libunity.so library=libandroid.so
+ELF_NEEDED module=libunity.so library=liblog.so
+ELF_NEEDED module=libunity.so library=libz.so
+ELF_NEEDED module=libunity.so library=libEGL.so
+ELF_NEEDED module=libunity.so library=libmediandk.so
+ELF_NEEDED module=libunity.so library=libm.so
+ELF_NEEDED module=libunity.so library=libdl.so
+ELF_NEEDED module=libunity.so library=libc.so
+DEPENDENCY_BATCH module=libil2cpp.so unique=0 slots=0
+ELF_NEEDED module=libil2cpp.so library=liblog.so
+ELF_NEEDED module=libil2cpp.so library=libm.so
+ELF_NEEDED module=libil2cpp.so library=libdl.so
+ELF_NEEDED module=libil2cpp.so library=libc.so
+DEPENDENCY_BATCH module=lib_burst_generated.so unique=0 slots=0
+ELF_NEEDED module=lib_burst_generated.so library=libm.so
+ELF_NEEDED module=lib_burst_generated.so library=libdl.so
+ELF_NEEDED module=lib_burst_generated.so library=libc.so
+DEPENDENCY_BATCH module=libc++_shared.so unique=0 slots=0
+ELF_NEEDED module=libc++_shared.so library=libc.so
+ELF_NEEDED module=libc++_shared.so library=libm.so
+ELF_NEEDED module=libc++_shared.so library=libdl.so
+DEPENDENCY_BATCH module=libswappywrapper.so unique=0 slots=0
+ELF_NEEDED module=libswappywrapper.so library=libandroid.so
+ELF_NEEDED module=libswappywrapper.so library=liblog.so
+ELF_NEEDED module=libswappywrapper.so library=libc++_shared.so
+ELF_NEEDED module=libswappywrapper.so library=libm.so
+ELF_NEEDED module=libswappywrapper.so library=libdl.so
+ELF_NEEDED module=libswappywrapper.so library=libc.so
+DEPENDENCY_BATCH_END
+APK_ASSET_ACCESS bundle_and_metadata=1
+BOOT_MS stage=assets_ready ms=5879
+ENTRY_CRC_OK lib/arm64-v8a/libmain.so bytes=6696
+BOOT_MS stage=libmain.so ms=5883
+PT_LOAD_STAGED segments=4 span=53648
+RELATIVE_APPLIED 9 local_symbols_applied=0 named_relocations_pending=12
+ENTRY_CRC_OK lib/arm64-v8a/libunity.so bytes=23722096
+BOOT_MS stage=libunity.so ms=6788
+PT_LOAD_STAGED segments=6 span=23786032
+UNITY_TEXT_VERIFIED bytes=16676112 JNI_OnLoad_va=0x7d2e70
+UNITY_TEXT_RX_RESULT bytes=16676112 rc=0 passed=1
+UNITY_HANDLE_RESULT path_alias_symbol_close=1
+RELATIVE_APPLIED 35189 local_symbols_applied=0 named_relocations_pending=357
+UNITY_INIT_ARRAY targets_verified=480 executed=0
+ENTRY_CRC_OK lib/arm64-v8a/libil2cpp.so bytes=98986048
+BOOT_MS stage=libil2cpp.so ms=9166
+PT_LOAD_STAGED segments=6 span=99049920
+RELATIVE_APPLIED 622773 local_symbols_applied=0 named_relocations_pending=2584
+ENTRY_CRC_OK lib/arm64-v8a/lib_burst_generated.so bytes=93640
+BOOT_MS stage=lib_burst_generated.so ms=9255
+PT_LOAD_STAGED segments=4 span=141112
+RELATIVE_APPLIED 3 local_symbols_applied=0 named_relocations_pending=166
+ENTRY_CRC_OK lib/arm64-v8a/libc++_shared.so bytes=1292904
+BOOT_MS stage=libc++_shared.so ms=9301
+PT_LOAD_STAGED segments=4 span=1370960
+RELATIVE_APPLIED 1587 local_symbols_applied=0 named_relocations_pending=2671
+ENTRY_CRC_OK lib/arm64-v8a/libswappywrapper.so bytes=329856
+BOOT_MS stage=libswappywrapper.so ms=9317
+PT_LOAD_STAGED segments=7 span=426496
+RELATIVE_APPLIED 165 local_symbols_applied=0 named_relocations_pending=535
+BOUND libmain.so self=0 dependency=0 host=12
+BOUND libunity.so self=1 dependency=0 host=354
+BOUND libil2cpp.so self=2292 dependency=0 host=292
+BOUND lib_burst_generated.so self=162 dependency=0 host=4
+BOUND libc++_shared.so self=2508 dependency=0 host=163
+BOUND libswappywrapper.so self=419 dependency=71 host=45
+GROUP_BIND_COMPLETE modules=6 slots=6325 target_only=0
+BOOT_MS stage=bind ms=9322
+MATH_ENTER sqrtf
+MATH_RESULT sqrtf got=9 expected=9 ok=1
+MATH_ENTER cosf
+MATH_RESULT cosf got=1 expected=1 ok=1
+MATH_ENTER sinf
+MATH_RESULT sinf got=0 expected=0 ok=1
+MATH_ENTER powf
+MATH_RESULT powf got=32 expected=32 ok=1
+MATH_ENTER cos
+MATH_RESULT cos got=1 expected=1 ok=1
+MATH_ENTER pow
+MATH_RESULT pow got=27 expected=27 ok=1
+MATH_ENTER exp2
+MATH_RESULT exp2 got=32 expected=32 ok=1
+MATH_ENTER log2f
+MATH_RESULT log2f got=3 expected=3 ok=1
+MATH_TEST_COMPLETE passed=8
+ZLIB_STREAM_ENTER
+ZLIB_STREAM_RESULT inflate=1 end=0 content_ok=1
+UNITY_STREAM_ENTER
+UNITY_STREAM_RESULT passed=1
+FINAL_IMPORTS pipe_signal_stdio_policy=1
+IP_CONVERSION_RESULT optional=1 passed=0
+PLATFORM_RESULT fd=1 clocks=1 page=4096 stdout=1 passed=1
+LIBDL_PROVIDER_RESULT passed=1
+SYNC_BATCH timed=1 signaled=1 token=1 passed=1
+SERVICES_BATCH properties=1 utc=1
+FILE_ABI_BATCH passed=1
+UTF8_BATCH passed=1
+RWLOCK_BASIC passed=1
+TLS_KEY_BATCH count=128 passed=1
+THREAD_IDENTITY passed=1
+TLS_THREAD_RESULT isolated=1 destructors=1 passed=1
+UNITY_PAGE_RANGE segment=0 offset=0x0 bytes=0x4f1000 flags=4
+UNITY_PAGE_RANGE segment=1 offset=0x4f4000 bytes=0xfe8000 flags=5
+UNITY_PAGE_RANGE segment=2 offset=0x14df000 bytes=0x55000 flags=4
+UNITY_PAGE_RANGE segment=3 offset=0x1536000 bytes=0x172000 flags=6
+UNITY_PAGE_RANGE segment=4 offset=0x16ac000 bytes=0x3000 flags=4
+UNITY_PAGE_RANGE segment=5 offset=0x16af000 bytes=0x1000 flags=6
+UNITY_RUNTIME_LAYOUT internal_relocations=35190 initializer_targets=480 valid=1
+UNITY_MAP segment=0 offset=0x0 rc=0x0
+UNITY_PERMISSIONS segment=0 perm=1 rc=0x0
+UNITY_MAP segment=1 offset=0x4f4000 rc=0x0
+UNITY_PERMISSIONS segment=1 perm=5 rc=0x0
+UNITY_MAP segment=2 offset=0x14df000 rc=0x0
+UNITY_PERMISSIONS segment=2 perm=1 rc=0x0
+UNITY_MAP segment=3 offset=0x1536000 rc=0x0
+UNITY_PERMISSIONS segment=3 perm=3 rc=0x0
+UNITY_MAP segment=4 offset=0x16ac000 rc=0x0
+UNITY_PERMISSIONS segment=4 perm=1 rc=0x0
+UNITY_MAP segment=5 offset=0x16af000 rc=0x0
+UNITY_PERMISSIONS segment=5 perm=3 rc=0x0
+UNITY_RUNTIME_MAP rc=0x0
+BOOT_MS stage=unity_map ms=9373
+DIAG_START unity_base=0x0
+LIBMAIN_JNI_ENTER
+LIBMAIN_JNI_RETURN version=0x10006 registered=1
+NATIVE_LOAD_ENTER
+RUNTIME_CALL JNI.GetStringUTFLength
+RUNTIME_CALL libc.malloc
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL libc.memcpy
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.GetJavaVM
+RUNTIME_CALL libc.snprintf
+RUNTIME_DLOPEN request=1 path=/local/arm64-v8a/libunity.so result=opened mode=runtime
+UNITY_DLSYM name=JNI_OnLoad found=1
+SYSPROP_MISS name=ro.arch
+UNITY_INIT_DONE count=480
+UI_LOOPER prepared=1
+UNITY_JNI_ENTER
+VA_REGION stack=0x8000000 size=0x78000000
+MMAP_RESERVE addr=0x70000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x10000000
+MUNMAP_GHOST addr=0x80000000 len=0xffff000
+MADVISE_RESERVED addr=0x70000000 len=0x100000 advice=0
+MPROTECT_RESERVED addr=0x70000000 len=0x100000 prot=3 committed=0x100000
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayer count=12
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayerForActivityOrService count=20
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityPlayerForGameActivity count=2
+UNITY_JNI_REGISTER class=com/unity3d/player/GoogleARCoreApi count=3
+UNITY_JNI_REGISTER class=com/unity3d/player/Camera2Wrapper count=5
+UNITY_JNI_REGISTER class=com/unity3d/player/HFPStatus count=2
+UNITY_JNI_REGISTER class=com/unity3d/player/AudioVolumeHandler count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityAccessibilityDelegate count=16
+UNITY_JNI_REGISTER class=com/unity3d/player/UnityCoreAssetPacksStatusCallbacks count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/OrientationLockListener count=1
+UNITY_JNI_REGISTER class=com/unity3d/player/SoftInputProvider count=1
+UNITY_JNI_RETURN version=0x10006
+BOOT_MS stage=jni_onload ms=9378
+UNITY_START_END version=0x10006 lifecycle=pending
+DIAG_START unity_base=0x107210000
+THREAD_START slot=1 entry=0xaec7406b0
+THREAD_END slot=1 name=?
+SELF_TEST futex=1 timed_wait_ms=20 guest_thread_tls=1 passed=1
+RUNTIME_CALL UNITY_PLAYER_INIT_ENTER
+ALOG V Unity: Context Type: ActivityOrService
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_REGISTER class=bitter/jnibridge/JNIBridge count=1
+UNITY_JNI_STUB_MEMBER android/app/Activity getIntent ()Landroid/content/Intent;
+UNITY_JNI_STUB_CLASS android/content/Intent
+UNITY_JNI_STUB_MEMBER android/content/Intent getExtras ()Landroid/os/Bundle;
+UNITY_JNI_STUB_CLASS android/os/Bundle
+UNITY_JNI_STUB_MEMBER android/os/Bundle containsKey (Ljava/lang/String;)Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x10cac20
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/res/AssetManager open (Ljava/lang/String;)Ljava/io/InputStream;
+UNITY_JNI_STUB_TEXT android/content/res/AssetManager.open "bin/Data/boot.config"
+UNITY_JNI_ASSET_OPEN bin/Data/boot.config ok
+UNITY_JNI_STUB_CLASS java/io/InputStream
+UNITY_JNI_CLASS_REQUIRED java.io.IOException
+UNITY_JNI_STUB_CLASS java/io/IOException
+UNITY_JNI_CLASS_REQUIRED java.util.Scanner
+UNITY_JNI_STUB_CLASS java/util/Scanner
+UNITY_JNI_STUB_MEMBER java/util/Scanner <init> (Ljava/io/InputStream;Ljava/lang/String;)V
+UNITY_JNI_STUB_NEW java/util/Scanner
+UNITY_JNI_STUB_MEMBER java/util/Scanner useDelimiter (Ljava/lang/String;)Ljava/util/Scanner;
+UNITY_JNI_STUB_TEXT java/util/Scanner.useDelimiter "\z"
+UNITY_JNI_STUB_MEMBER java/util/Scanner next ()Ljava/lang/String;
+UNITY_JNI_SCANNER_TEXT bytes=195
+UNITY_JNI_CLASS_REQUIRED java.util.NoSuchElementException
+UNITY_JNI_STUB_CLASS java/util/NoSuchElementException
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_CLASS android/content/res/Configuration
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.content.pm.ActivityInfo
+UNITY_JNI_STUB_CLASS android/content/pm/ActivityInfo
+UNITY_JNI_STUB_MEMBER android/content/pm/ActivityInfo SCREEN_ORIENTATION_PORTRAIT I
+UNITY_JNI_STUB_INT android/content/pm/ActivityInfo.SCREEN_ORIENTATION_PORTRAIT -> 1
+RUNTIME_CALL UNITY_PLAYER_RESUME_ENTER
+RUNTIME_CALL UNITY_PLAYER_SURFACE_ENTER
+RUNTIME_CALL UNITY_PLAYER_RENDER_ENTER
+PAD_CONNECTED 1 style=0x2 after_ms=0
+UNITY_PLAYER_FRAME_ENTER n=0
+BOOT_MS stage=first_frame ms=9449
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService executeMainThreadJobs ()V
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+DLOPEN_PROVIDER name=libc.so
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Process
+UNITY_JNI_STUB_CLASS android/os/Process
+UNITY_JNI_STUB_MEMBER android/os/Process setThreadPriority (II)V
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+THREAD_NAME slot=0 name=UnityMain
+FILE_OPEN path=/proc/self/maps flags=0x88000 fd=-1 errno=2
+MMAP_RESERVE addr=0x50000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x20000000
+MUNMAP_GHOST addr=0x60000000 len=0xffff000
+MADVISE_RESERVED addr=0x50000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x50000000 len=0x400000 prot=3 committed=0x500000
+MMAP_RESERVE addr=0x40000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x30000000
+MUNMAP_GHOST addr=0x50000000 len=0xffff000
+MADVISE_RESERVED addr=0x40000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x40000000 len=0x1000000 prot=3 committed=0x1500000
+ALOG I Unity: MemoryManager: Using 'Dynamic Heap' Allocator.
+MMAP_RESERVE addr=0x30000000 len=0x1ffff000 kept=0x10000000 region=stack reserved=0x40000000
+MUNMAP_GHOST addr=0x40000000 len=0xffff000
+MADVISE_RESERVED addr=0x30000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0x30000000 len=0x1000000 prot=3 committed=0x2500000
+MMAP_RESERVE addr=0x2f0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x50000000
+MUNMAP_GHOST addr=0x300000000 len=0xffff000
+MADVISE_RESERVED addr=0x2f0000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x2f0000000 len=0x400000 prot=3 committed=0x2900000
+MMAP_RESERVE addr=0xd30000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x60000000
+MUNMAP_GHOST addr=0xd40000000 len=0xffff000
+MADVISE_RESERVED addr=0xd30000000 len=0x200000 advice=0
+MPROTECT_RESERVED addr=0xd30000000 len=0x200000 prot=3 committed=0x2b00000
+MMAP_RESERVE addr=0x6d0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x70000000
+MUNMAP_GHOST addr=0x6e0000000 len=0xffff000
+MADVISE_RESERVED addr=0x6d0000000 len=0x400000 advice=0
+MPROTECT_RESERVED addr=0x6d0000000 len=0x400000 prot=3 committed=0x2f00000
+MMAP_RESERVE addr=0xc0000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x80000000
+MUNMAP_GHOST addr=0xd0000000 len=0xffff000
+MADVISE_RESERVED addr=0xc0000000 len=0x1000000 advice=0
+MPROTECT_RESERVED addr=0xc0000000 len=0x1000000 prot=3 committed=0x3f00000
+THREAD_START slot=1 unity_off=0xbc7c24
+MMAP_RESERVE addr=0x430000000 len=0x1ffff000 kept=0x10000000 region=aslr reserved=0x90000000
+MUNMAP_GHOST addr=0x440000000 len=0xffff000
+MADVISE_RESERVED addr=0x430000000 len=0x100000 advice=0
+MPROTECT_RESERVED addr=0x430000000 len=0x100000 prot=3 committed=0x4000000
+MADVISE_RESERVED addr=0x6d0800000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x6d0800000 len=0x10000 prot=3 committed=0x4010000
+THREAD_NAME slot=1 name=AssetGarbageCol
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+THREAD_START slot=2 unity_off=0xbc7c24
+MADVISE_RESERVED addr=0x6d0820000 len=0x10000 advice=0
+MPROTECT_RESERVED addr=0x6d0820000 len=0x10000 prot=3 committed=0x4020000
+THREAD_NAME slot=2 name=AssetGarbageCol
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_DEFAULT slot=142 CallStaticVoidMethodV unity_call_va=0x10d5c00
+UNITY_JNI_CLASS_REQUIRED android.media.AudioManager$OnAudioFocusChangeListener
+UNITY_JNI_STUB_CLASS android/media/AudioManager$OnAudioFocusChangeListener
+UNITY_JNI_ARRAY type=L len=1 count=1 bytes=8
+UNITY_JNI_STUB_MEMBER bitter/jnibridge/JNIBridge newInterfaceProxy (J[Ljava/lang/Class;)Ljava/lang/Object;
+JAVA_PROXY_NEW ptr=0x50001ed0 first=android/media/AudioManager$OnAudioFocusChangeListener count=1
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService initializeGoogleAr ()Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x7acb1c
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService shouldSetGameState ()Z
+UNITY_JNI_DEFAULT slot=37 CallBooleanMethod unity_call_va=0x7acb1c
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Environment
+UNITY_JNI_STUB_CLASS android/os/Environment
+UNITY_JNI_STUB_MEMBER android/os/Environment getExternalStorageState ()Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Environment getExternalStorageState "mounted"
+UNITY_JNI_STUB_MEMBER android/os/Environment MEDIA_MOUNTED Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Environment MEDIA_MOUNTED "mounted"
+UNITY_JNI_STUB_MEMBER java/lang/String equals (Ljava/lang/Object;)Z
+UNITY_JNI_STUB_SCALAR java/lang/String.equals -> 1
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_MEMBER java/io/File getParent ()Ljava/lang/String;
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+FILE_OPEN path=/switch/gambonanza/538d5f5a93692a021aef5cfe8e6cd55f flags=0x2 fd=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/538d5f5a93692a021aef5cfe8e6cd55f flags=0x242 fd=6 errno=0
+FILE_UNLINK path=/switch/gambonanza/538d5f5a93692a021aef5cfe8e6cd55f_tmp rc=0 errno=0
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+MMAP addr=0x767bdb000 len=0x40000 prot=3 flags=0x20122 fd=-1 total=0x40000
+MUNMAP addr=0x767bdb000 len=0x40000 released=0x40000 total=0x0
+RUNTIME_CALL JNI.PushLocalFrame
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo splitPublicSourceDirs [Ljava/lang/String;
+RUNTIME_CALL GetObjectField unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10d070c
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/PlayAssetDeliveryUnityWrapper init (Lcom/unity3d/player/UnityPlayer;Landroid/content/Context;)Lcom/unity3d/player/PlayAssetDeliveryUnityWrapper;
+RUNTIME_CALL CallStaticObjectMethodV unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acee8
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object playCoreApiMissing ()Z
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityCoreAssetPacksStatusCallbacks <init> ()V
+RUNTIME_CALL NewObject unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acf54
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object registerDownloadStatusListener (Lcom/unity3d/player/IAssetPackManagerDownloadStatusCallback;)Ljava/lang/Object;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7acbf4
+RUNTIME_CALL GetObjectClass unknown object
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x7ac95c
+UNITY_JNI_STUB_MEMBER java/lang/Object getAssetPackState (Ljava/lang/String;Lcom/unity3d/player/IAssetPackManagerStatusQueryCallback;)V
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+UNITY_JNI_DEFAULT slot=62 CallVoidMethodV
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/Context getObbDirs ()[Ljava/io/File;
+RUNTIME_CALL CallObjectMethod unsupported
+UNITY_JNI_DEFAULT_RESULT unity_call_va=0x10ccfc0
+UNITY_JNI_ARRAY type=L len=1 count=2 bytes=16
+UNITY_JNI_STUB_MEMBER android/content/Context getPackageManager ()Landroid/content/pm/PackageManager;
+UNITY_JNI_STUB_CLASS android/content/pm/PackageManager
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageManager getPackageInfo (Ljava/lang/String;I)Landroid/content/pm/PackageInfo;
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getPackageInfo "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_CLASS android/content/pm/PackageInfo
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageInfo versionCode I
+UNITY_JNI_STUB_INT android/content/pm/PackageInfo.versionCode -> 157
+UNITY_JNI_STUB_MEMBER java/lang/String length ()I
+UNITY_JNI_STUB_SCALAR java/lang/String.length -> 24
+UNITY_JNI_STUB_SCALAR java/lang/String.length -> 30
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED java.lang.Runnable
+UNITY_JNI_STUB_CLASS java/lang/Runnable
+UNITY_JNI_ARRAY type=L len=1 count=3 bytes=24
+JAVA_PROXY_NEW ptr=0x500036b0 first=java/lang/Runnable count=1
+UNITY_JNI_DEFAULT slot=226 NewWeakGlobalRef unity_call_va=0x10eac80
+UNITY_JNI_STUB_MEMBER android/app/Activity runOnUiThread (Ljava/lang/Runnable;)V
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/Context MODE_PRIVATE I
+UNITY_JNI_DEFAULT slot=150 GetStaticIntField unity_call_va=0x10cc720
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+UNITY_JNI_STUB_MEMBER android/content/Context getSharedPreferences (Ljava/lang/String;I)Landroid/content/SharedPreferences;
+UNITY_JNI_STUB_TEXT android/content/Context.getSharedPreferences "com.strayfawnstudio.gambonanza.v2.playerprefs"
+UNITY_JNI_STUB_CLASS android/content/SharedPreferences
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences edit ()Landroid/content/SharedPreferences$Editor;
+UNITY_JNI_STUB_CLASS android/content/SharedPreferences$Editor
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences getInt (Ljava/lang/String;I)I
+UNITY_JNI_STUB_TEXT android/content/Context.getSharedPreferences "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences getAll ()Ljava/util/Map;
+UNITY_JNI_STUB_CLASS java/util/Map
+UNITY_JNI_STUB_MEMBER java/util/Map entrySet ()Ljava/util/Set;
+UNITY_JNI_STUB_CLASS java/util/Set
+UNITY_JNI_STUB_MEMBER java/util/Set iterator ()Ljava/util/Iterator;
+UNITY_JNI_STUB_CLASS java/util/Iterator
+UNITY_JNI_STUB_MEMBER java/util/Iterator hasNext ()Z
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences$Editor putInt (Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
+UNITY_JNI_STUB_TEXT android/content/SharedPreferences$Editor.putInt "__UNITY_PLAYERPREFS_VERSION__"
+UNITY_JNI_STUB_MEMBER android/content/SharedPreferences$Editor apply ()V
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService supportsWindowInsetController ()Z
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER com/unity3d/player/UnityPlayerForActivityOrService applyWindowUIChanges (Z)V
+SYSPROP_MISS name=ro.product.cpu.abi2
+SYSPROP_MISS name=ro.product.cpu.abi2
+SYSPROP_MISS name=ro.product.cpu.abi2
+ALOG I Unity: SystemInfo CPU = ARM64 FP ASIMD, Cores = 3, Memory = 3189mb
+
+ALOG I Unity: SystemInfo ARM big.LITTLE configuration: 3 big (mask: 0x7), 0 little (mask: 0x0)
+
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_TEXT android/content/pm/PackageManager.getPackageInfo "com.strayfawnstudio.gambonanza"
+UNITY_JNI_STUB_MEMBER android/content/pm/PackageInfo versionName Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/content/pm/PackageInfo versionName "1.5.7"
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_CLASS_REQUIRED android.os.Build$VERSION
+UNITY_JNI_STUB_CLASS android/os/Build$VERSION
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION SDK_INT I
+UNITY_JNI_STUB_INT android/os/Build$VERSION.SDK_INT -> 33
+RUNTIME_CALL JNI.PushLocalFrame
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo minSdkVersion I
+UNITY_JNI_STUB_INT android/content/pm/ApplicationInfo.minSdkVersion -> 23
+RUNTIME_CALL JNI.PushLocalFrame (further calls not logged)
+UNITY_JNI_STUB_MEMBER android/content/pm/ApplicationInfo targetSdkVersion I
+UNITY_JNI_STUB_INT android/content/pm/ApplicationInfo.targetSdkVersion -> 34
+ALOG I Unity: ApplicationInfo 'com.strayfawnstudio.gambonanza', Version '1.5.7', Min API Level '23', Target API Level '34'
+
+ALOG I Unity: Built from '6000.3/respin/6000.3.28f1-21f78c3e21d1' branch, Version '6000.3.28f1 (8f082d2fe476)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+
+UNITY_JNI_CLASS_REQUIRED android.os.Build
+UNITY_JNI_STUB_CLASS android/os/Build
+UNITY_JNI_STUB_MEMBER android/os/Build MANUFACTURER Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build MANUFACTURER "Nintendo"
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/os/Build MODEL Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build MODEL "Switch"
+RUNTIME_CALL JNI.GetStringUTFChars
+UNITY_JNI_STUB_MEMBER android/os/Build$VERSION RELEASE Ljava/lang/String;
+UNITY_JNI_STUB_STRING android/os/Build$VERSION RELEASE "13"
+RUNTIME_CALL JNI.GetStringUTFChars
+ALOG I Unity: Device Model 'Nintendo Switch', OS 'Android OS 13 (API 33)'
+
+UNITY_JNI_STUB_MEMBER java/lang/Object getClass ()Ljava/lang/Class;
+UNITY_JNI_STUB_MEMBER java/lang/ClassLoader findLibrary (Ljava/lang/String;)Ljava/lang/String;
+UNITY_JNI_STUB_TEXT java/lang/ClassLoader.findLibrary "il2cpp"
+UNITY_JNI_FIND_LIBRARY il2cpp -> libil2cpp.so
+RUNTIME_CALL JNI.GetStringUTFChars
+RUNTIME_CALL JNI.ReleaseStringUTFChars
+MODULE_MAPPED libil2cpp.so base=0xcf49d8000 bytes=0x5e77000 relocations=625357
+MODULE_INIT libil2cpp.so init=0 array=22
+SYSPROP_MISS name=ro.arch
+MODULE_INIT_DONE libil2cpp.so
+DLOPEN_MODULE name=libil2cpp.so
+ALOG I IL2CPP: JNI_OnLoad
+MODULE_JNI_ONLOAD name=libil2cpp.so version=0x10006
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/unity.ver flags=0x0 fd=-1 errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/Newtonsoft.Json.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/._Newtonsoft.Json.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/mscorlib.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/._mscorlib.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/System.Collections.Immutable.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/._System.Collections.Immutable.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/System.Data.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/._System.Data.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/System.Drawing.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp/._System.Drawing.dll-resources.dat_tmp rc=0 errno=0
+FILE_RMDIR path=/switch/gambonanza/files/il2cpp_tmp/Resources_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/._Resources_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/unity_app_guid_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/._unity_app_guid_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Metadata_tmp/global-metadata.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/Metadata_tmp/._global-metadata.dat_tmp rc=0 errno=0
+FILE_RMDIR path=/switch/gambonanza/files/il2cpp_tmp/Metadata_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp_tmp/._Metadata_tmp rc=0 errno=0
+FILE_RMDIR path=/switch/gambonanza/files/il2cpp_tmp rc=0 errno=0
+FILE_MKDIR path=/switch/gambonanza/files/il2cpp rc=0 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources to=/switch/gambonanza/files/il2cpp/Resources_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources rc=-1 errno=2
+FILE_MKDIR path=/switch/gambonanza/files/il2cpp/Resources rc=0 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Metadata to=/switch/gambonanza/files/il2cpp/Metadata_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Metadata errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Metadata rc=-1 errno=2
+FILE_MKDIR path=/switch/gambonanza/files/il2cpp/Metadata rc=0 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Metadata/global-metadata.dat to=/switch/gambonanza/files/il2cpp/Metadata/global-metadata.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Metadata/global-metadata.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Metadata/global-metadata.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Metadata/global-metadata.dat flags=0x241 fd=8 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources_tmp/Newtonsoft.Json.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources_tmp/System.Drawing.dll-resources.dat_tmp rc=0 errno=0
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=2005
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=running object=0x140366a0 for_ms=0
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=1896
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=1896
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources_tmp/System.Collections.Immutable.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources_tmp/System.Data.dll-resources.dat_tmp rc=0 errno=0
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources_tmp/mscorlib.dll-resources.dat_tmp rc=0 errno=0
+FILE_RMDIR path=/switch/gambonanza/files/il2cpp/Resources_tmp rc=0 errno=0
+FILE_MKDIR path=/switch/gambonanza/files/il2cpp/Resources rc=0 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/Newtonsoft.Json.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Drawing.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Collections.Immutable.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/System.Data.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat to=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/Resources/mscorlib.dll-resources.dat flags=0x241 fd=8 errno=0
+FILE_RENAME from=/switch/gambonanza/files/il2cpp/._Resources to=/switch/gambonanza/files/il2cpp/._Resources_tmp rc=-1 replaced=0 errno=2
+FILE_STAT path=/switch/gambonanza/files/il2cpp/._Resources errno=2
+FILE_UNLINK path=/switch/gambonanza/files/il2cpp/._Resources rc=-1 errno=2
+FILE_OPEN path=/switch/gambonanza/files/il2cpp/._Resources flags=0x241 fd=7 errno=0
+UNITY_JNI_CLASS_REQUIRED android.content.DialogInterface$OnClickListener
+UNITY_JNI_STUB_CLASS android/content/DialogInterface$OnClickListener
+UNITY_JNI_CLASS_REQUIRED android.content.DialogInterface$OnKeyListener
+UNITY_JNI_STUB_CLASS android/content/DialogInterface$OnKeyListener
+UNITY_JNI_CLASS_REQUIRED android.content.DialogInterface$OnCancelListener
+UNITY_JNI_STUB_CLASS android/content/DialogInterface$OnCancelListener
+UNITY_JNI_CLASS_REQUIRED android.widget.CompoundButton$OnCheckedChangeListener
+UNITY_JNI_STUB_CLASS android/widget/CompoundButton$OnCheckedChangeListener
+UNITY_JNI_ARRAY type=L len=5 count=4 bytes=64
+JAVA_PROXY_NEW ptr=0x14036760 first=android/content/DialogInterface$OnClickListener count=4
+UNITY_JNI_CLASS_REQUIRED android.app.AlertDialog$Builder
+UNITY_JNI_STUB_CLASS android/app/AlertDialog$Builder
+UNITY_JNI_STUB_MEMBER android/app/AlertDialog$Builder <init> (Landroid/content/Context;)V
+UNITY_JNI_STUB_NEW android/app/AlertDialog$Builder
+UNITY_JNI_STUB_MEMBER android/app/AlertDialog$Builder setTitle (Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+UNITY_JNI_STUB_TEXT android/app/AlertDialog$Builder.setTitle "Error"
+UNITY_JNI_STUB_MEMBER android/app/AlertDialog$Builder setMessage (Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+UNITY_JNI_STUB_TEXT android/app/AlertDialog$Builder.setMessage "Not enough storage space to install required resources."
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=7008
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=4837
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=6899
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=6899
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=12013
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=9842
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=11904
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=11904
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=17016
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=14845
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=16907
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=16907
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=22020
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=19849
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=21911
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=21911
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=27023
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=24852
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=26914
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=26914
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=32027
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=29856
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=31918
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=31918
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=37031
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=34860
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=36922
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=36922
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=42037
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=39866
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=41928
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=41928
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=47038
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=44867
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=46929
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=46929
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=52043
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=49872
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=51934
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=51934
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=57046
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=54875
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=56937
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=56937
+WATCHDOG_ALIVE frames=0 swaps=0 mapped=0x4020000 signals=1 delivered=0 threads=5
+WATCHDOG_STALL frames=0 swaps=0 stalled_ms=62051
+WATCHDOG_THREAD slot=0 name=UnityMain entry=0x0 state=cond object=0x140367d0 for_ms=59880
+WATCHDOG_THREAD slot=1 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e3b0 for_ms=61942
+WATCHDOG_THREAD slot=2 name=AssetGarbageCol entry=unity+0xbc7c24 state=futex object=0x4020e580 for_ms=61942

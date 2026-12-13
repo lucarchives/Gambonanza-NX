@@ -1,0 +1,18 @@
+# Game files and personal data: never published
+*.apk
+*.obb
+projet/icon*.jpg
+sortie/
+livraison/
+sauvegardes/
+preuves/captures-*/
+SHA256SUMS.txt
+# Build outputs
+projet/build/
+*.nro
+*.elf
+*.nacp
+*.nso
+# macOS
+.DS_Store
+._*
