@@ -297,10 +297,11 @@ static void *copy_event(void *obj) {
 }
 static void *new_array(char type,int32_t len);
 static void *array_elements(void *e,void *arr,unsigned char *copy);
+static int touch_only;
 static void *input_device_ids(void) {
-    void *arr=new_array('I',2);
+    void *arr=new_array('I',touch_only ? 1 : 2);
     int32_t *ids=arr ? array_elements(NULL,arr,NULL) : NULL;
-    if (ids) { ids[0]=DEV_TOUCH; ids[1]=DEV_PAD; }
+    if (ids) { ids[0]=DEV_TOUCH; if (!touch_only) ids[1]=DEV_PAD; }
     return arr;
 }
 static unsigned inject_logged;
@@ -317,9 +318,12 @@ static void inject(InjectFn fn,FakeEvent *e) {
 }
 
 typedef struct { int count; int ids[MAX_POINTERS]; float x[MAX_POINTERS], y[MAX_POINTERS]; } TouchSet;
+#include "hybrid.inc"
+#include "gesture.inc"
 static TouchSet touch_prev;
 static int64_t touch_down_ms;
 static void touch_event(InjectFn fn,const TouchSet *set,int action,int index) {
+    if(htouch(fn,set,action,index))return;
     FakeEvent *e=new_event(1,SRC_TOUCH,DEV_TOUCH);
     e->action=action; e->index=index; e->count=set->count; e->down_ms=touch_down_ms;
     memcpy(e->ids,set->ids,sizeof(e->ids)); memcpy(e->x,set->x,sizeof(e->x)); memcpy(e->y,set->y,sizeof(e->y));
@@ -329,10 +333,9 @@ static int touch_find(const TouchSet *s,int id) {
     for (int i=0;i<s->count;++i) if (s->ids[i]==id) return i;
     return -1;
 }
-static void pump_touch(InjectFn fn) {
-    HidTouchScreenState st={0};
+static void apply_touch(InjectFn fn,HidTouchScreenState st) {
     TouchSet now={0};
-    if (hidGetTouchScreenStates(&st,1)) {
+    {
         for (int i=0;i<st.count && now.count<MAX_POINTERS;++i) {
             now.ids[now.count]=(int)st.touches[i].finger_id;
             now.x[now.count]=(float)st.touches[i].x;
@@ -366,6 +369,27 @@ static void pump_touch(InjectFn fn) {
     touch_prev=cur;
 }
 
+
+static void pump_touch(InjectFn fn) {
+    static HidTouchScreenState samples[16];
+    static u64 last;
+    static int started;
+    size_t n=hidGetTouchScreenStates(samples,16);
+    if (!n) return;
+    if (!started) n=1;
+    /* libnx returns newest first. Process unseen samples in time order. */
+    while (n) {
+        HidTouchScreenState *st=&samples[--n];
+        if (started && (int64_t)(st->sampling_number-last)<=0) continue;
+        last=st->sampling_number;
+        started=1;
+        if (st->count || touch_prev.count) {
+
+            apply_touch(fn,*st);
+        }
+    }
+}
+
 /* Joy-Con as an Android gamepad: the game's UI navigation reads these
  * (0.54's stick cursor was dropped: navigation with the pad works better). */
 static const struct { u64 button; int keycode; } pad_keys[]={
@@ -392,6 +416,7 @@ static void pump_pad(InjectFn fn,PadState *pad) {
     for (size_t i=0;i<sizeof(pad_keys)/sizeof(*pad_keys);++i) {
         int act=(down & pad_keys[i].button) ? ACT_DOWN : (up & pad_keys[i].button) ? ACT_UP : -1;
         if (act<0) continue;
+        if(act==ACT_DOWN)hpad_input();
         FakeEvent *e=new_event(2,SRC_GAMEPAD,DEV_PAD);
         e->action=act; e->keycode=pad_keys[i].keycode; e->down_ms=e->time_ms;
         inject(fn,e);
@@ -399,7 +424,13 @@ static void pump_pad(InjectFn fn,PadState *pad) {
     HidAnalogStickState l=padGetStickPos(pad,0), r=padGetStickPos(pad,1);
     float v[4]={l.x/32767.0f,-l.y/32767.0f,r.x/32767.0f,-r.y/32767.0f};
     for (int i=0;i<4;++i) if (v[i]>-0.12f && v[i]<0.12f) v[i]=0; /* dead zone */
+    /* During a shop drag, small analog drift must not take ownership of
+       the cursor. Buttons and deliberate stick deflections still pass. */
+    if(shop_pointer_busy()){
+        for(int i=0;i<4;i++)if(v[i]>-0.35f && v[i]<0.35f)v[i]=0;
+    }
     if (!memcmp(v,stick_prev,sizeof(v))) return;
+    if(v[0]||v[1]||v[2]||v[3])hpad_input();
     memcpy(stick_prev,v,sizeof(v));
     FakeEvent *e=new_event(1,SRC_JOYSTICK,DEV_PAD);
     e->action=ACT_MOVE; e->count=1; e->down_ms=e->time_ms;

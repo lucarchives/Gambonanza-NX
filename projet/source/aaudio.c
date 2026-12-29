@@ -66,14 +66,14 @@ int32_t AAudioStreamBuilder_openStream(void *bp,void **out) {
              b->channels,b->format,b->frames_per_callback,b->data!=NULL);
     if (b->direction!=0) return E_UNIMPLEMENTED;
     if (!b->data) return E_UNIMPLEMENTED; /* blocking write mode is not provided */
-    /* Like a real device, the stream runs at the mixer rate (48 kHz) whatever
-     * was asked: FMOD reads it back with AAudioStream_getSampleRate. */
+    /* Preserve FMOD's requested rate. Convert at the hardware boundary. */
+    if (b->rate && b->rate!=RATE && b->rate!=RATE/2) return E_INVALID_RATE;
     if (b->channels<0 || b->channels>8) return E_ILLEGAL;
     if (b->format && b->format!=F_I16 && b->format!=F_FLOAT) return E_INVALID_FORMAT;
     Stream *s=calloc(1,sizeof(*s));
     if (!s) return E_NO_MEMORY;
     s->cfg=*b;
-    s->cfg.rate=RATE;
+    if (!s->cfg.rate) s->cfg.rate=RATE;
     if (!s->cfg.channels) s->cfg.channels=2;
     if (!s->cfg.format) s->cfg.format=F_FLOAT;
     if (s->cfg.frames_per_callback<=0 || s->cfg.frames_per_callback>4096) s->cfg.frames_per_callback=BURST;
@@ -104,18 +104,25 @@ static int16_t clamp16(float v) {
     return (int16_t)(v>32767.0f ? 32767 : v<-32768.0f ? -32768 : v);
 }
 /* Converts one callback block to interleaved stereo s16. */
-static void convert(const Stream *s,const void *src,int16_t *dst,int frames) {
+static void convert(const Stream *s,const void *src,int16_t *dst,int frames,int16_t prev[2],int primed) {
     int ch=s->cfg.channels;
     for (int i=0;i<frames;++i) for (int c=0;c<2;++c) {
         int from=ch==1 ? 0 : c;
-        dst[2*i+c]=s->cfg.format==F_FLOAT ? clamp16(((const float *)src)[i*ch+from])
+        int16_t v=s->cfg.format==F_FLOAT ? clamp16(((const float *)src)[i*ch+from])
                                           : ((const int16_t *)src)[i*ch+from];
+        if (s->cfg.rate==RATE/2) {
+            dst[4*i+c]=(i || primed) ? ((int)prev[c]+v)/2 : v;
+            dst[4*i+2+c]=v;
+            prev[c]=v;
+        } else dst[2*i+c]=v;
     }
 }
 static void *pump(void *arg) {
     Stream *s=arg;
     const int frames=s->cfg.frames_per_callback;
-    const size_t bytes=(size_t)frames*2*sizeof(int16_t);
+    int16_t prev[2]={0};
+    int primed=0;
+    const size_t bytes=(size_t)frames*(RATE/s->cfg.rate)*2*sizeof(int16_t);
     const size_t size=(bytes+0xfff)&~(size_t)0xfff;
     size_t sample=s->cfg.format==F_FLOAT ? sizeof(float) : sizeof(int16_t);
     void *scratch=malloc((size_t)frames*s->cfg.channels*sample);
@@ -138,7 +145,8 @@ static void *pump(void *arg) {
             slot=released;
         }
         int keep=s->cfg.data(s,s->cfg.data_user,scratch,frames)==0;
-        convert(s,scratch,slot->buffer,frames);
+        convert(s,scratch,slot->buffer,frames,prev,primed);
+        primed=1;
         audoutAppendAudioOutBuffer(slot);
         if (!keep) break;
     }

@@ -1305,7 +1305,13 @@ static int try_player(void) {
             observed("UNITY_PLAYER_USER_EXIT");
             break;
         }
-        if (inject_fn) { pump_touch(inject_fn); pump_pad(inject_fn,&controller); }
+        if (inject_fn) {
+            hbegin(inject_fn,(held&HidNpadButton_A)!=0);
+            if (!touch_only) pump_pad(inject_fn,&controller);
+            pump_touch(inject_fn);
+            hend();
+            hconfirm(inject_fn);
+        }
         if (frames<5) { fprintf(trace,"UNITY_PLAYER_FRAME_ENTER n=%u\n",frames); if (!frames) diag_mark(trace,"first_frame"); else diag_flush(trace); }
         /* Run the UI looper like Android's main thread does between frames:
          * Unity's UI pipe callbacks and Choreographer frame callbacks. */
@@ -1539,6 +1545,14 @@ int run_native_loader(FILE *log,const uint8_t *elf,size_t file_size,
         env_table[215]=(const void*)register_methods;
         install_arrays(env_table);
         active_base=m.base; active_span=span; registered=0; trace=log;
+        FILE *touch_flag=fopen("sdmc:/switch/gambonanza/legacy_touch_only","rb");
+        touch_only=touch_flag!=NULL;
+        if (touch_flag) fclose(touch_flag);
+        FILE *legacy=fopen("sdmc:/switch/gambonanza/legacy_input","rb");
+        hg.raw=legacy!=NULL;
+        if(legacy)fclose(legacy);
+        fprintf(trace,"HYBRID enabled=%d\n",!hg.raw && !touch_only);
+        fprintf(trace,"LOCAL_TOUCH_ONLY %d\n",touch_only);
         diag_start(log,0);
         env_table[164]=(const void*)string_length; /* ASCII: UTF-16 length == UTF-8 length */
         env_table[168]=(const void*)string_length;
