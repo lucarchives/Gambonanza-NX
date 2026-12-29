@@ -1,6 +1,6 @@
 # Gambonanza NX
 
-**Offline homebrew port of Gambonanza for Nintendo Switch 1 — version 1.1.6.** The NRO loads the ARM64 libraries from the Android APK 1.5.7 (Unity 6000.3.28f1, IL2CPP). It gives them an emulated Android environment: JNI, Looper, EGL, AAudio and files. The game is fully playable at 60 frames per second, including menus, runs, the shop and saves. Sound, the touch screen and the Joy-Con all work.
+**Offline homebrew port of Gambonanza for Nintendo Switch 1 — version 1.2.0.** The NRO loads the ARM64 libraries from the Android APK 1.5.7 (Unity 6000.3.28f1, IL2CPP). It gives them an emulated Android environment: JNI, Looper, EGL, AAudio and files. The game is fully playable at 60 frames per second, including menus, runs, the shop and saves. Sound, the touch screen and the Joy-Con all work.
 
 > **Important: this repository contains no game files.** You must supply **your own copy of Gambonanza (Android APK 1.5.7), obtained legally** by buying the game. Do not ask for or share the APK or the game data.
 
@@ -8,7 +8,7 @@
 
 You need a Switch running Atmosphère with the homebrew menu.
 
-1. Download `Gambonanza-NX-1.1.zip` from the **Releases** page.
+1. Download `Gambonanza-NX-1.2.0.zip` from the **Releases** page.
 2. Copy its `switch` folder to the root of the SD card.
 3. Rename your own Gambonanza 1.5.7 APK to `game.apk`. Put it in `sdmc:/switch/gambonanza/`, next to `gambonanza.nro`.
 4. Start "Gambonanza NX" from the homebrew menu in application mode, not from the Album. To do this, hold R while opening an installed game.
@@ -26,8 +26,17 @@ You need a Switch running Atmosphère with the homebrew menu.
 | + | Pause |
 | − | Run information |
 | Left stick or D-pad | Move |
-| Touch screen | Supported |
+| Touch screen | See below |
 | HOME, or + and − together | Quit |
+
+**Touch screen (new in 1.2.0, handheld mode):** touch and Joy-Con navigation work together.
+
+- Tap a menu item once, and drag the volume sliders.
+- Tap a shop item twice: the first tap selects it, the second confirms.
+- Drag a piece to move it, or tap a reserve piece and then its destination.
+- To go back to the original touch input, create an empty file named `legacy_input` next to `gambonanza.nro` and restart. Delete it to use the new controls again.
+
+These controls have not been fully tested on a console yet. Back up your saves first, and please report problems with the game screen and the steps that caused them.
 
 **Saves** are stored in `sdmc:/switch/gambonanza/files/` (`save.*`, `settings.json`). Copy them before you delete the `gambonanza` folder.
 
@@ -54,6 +63,11 @@ The documentation below is in French:
 | `validation/` | Build and SD card preparation scripts, host tests |
 | `preuves/` | Reference console `boot.log` files (0.65, 1.0, 1.1, 1.1.1, 1.1.4) |
 | `archives/` | Old Windows/deko3d branch, logs from 0.27 to 0.63, debugging tools and libraries |
+
+## Credits
+
+- [lucarchives](https://github.com/lucarchives): original port.
+- [SadTatar](https://github.com/SadTatar): hybrid touchscreen and Joy-Con controls, and the audio playback speed fix (1.2.0).
 
 ## Legal
 

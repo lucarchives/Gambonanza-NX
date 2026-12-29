@@ -1552,7 +1552,7 @@ int run_native_loader(FILE *log,const uint8_t *elf,size_t file_size,
         hg.raw=legacy!=NULL;
         if(legacy)fclose(legacy);
         fprintf(trace,"HYBRID enabled=%d\n",!hg.raw && !touch_only);
-        fprintf(trace,"LOCAL_TOUCH_ONLY %d\n",touch_only);
+        fprintf(trace,"TOUCH_ONLY %d\n",touch_only);
         diag_start(log,0);
         env_table[164]=(const void*)string_length; /* ASCII: UTF-16 length == UTF-8 length */
         env_table[168]=(const void*)string_length;

@@ -193,7 +193,7 @@ int main(void) {
          * booting; in game, every 10 s only in debug mode. The quiet mode
          * keeps 1 MB in memory (about 40 min of play) to spare the card. */
         setvbuf(log, NULL, _IOFBF, diag_verbose ? 1 << 16 : 1 << 20);
-        fputs("Gambonanza NX 1.1.6-local7\n", log);
+        fputs("Gambonanza NX 1.2.0\n", log);
         fprintf(log, "LOG_MODE %s\n", diag_verbose ? "debug (flush every 10 s)" : "quiet (boot, + and - exit or crash only)");
         diag_mark(log, "start");
         fprintf(log, "CPU_BOOST fastload=0x%x\n", (unsigned)boost);

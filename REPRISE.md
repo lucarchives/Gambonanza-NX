@@ -1,5 +1,11 @@
 # État technique et priorités
 
+## Nouveautés 1.2.0 (contribution de SadTatar)
+
+- **Tactile hybride** (`hybrid.inc`, `gesture.inc`, `ui_touch.inc`, `shop_input.inc`) : le doigt pilote le curseur de la manette par l'API IL2CPP du jeu. Un fichier vide `legacy_input` à côté du NRO rétablit l'ancien tactile.
+- **Audio** (`aaudio.c`) : le flux garde les 24 kHz demandés par FMOD, puis il est converti en 48 kHz à la sortie.
+- **À valider sur console** : son, menus, curseurs de volume, boutique, déplacement des pièces.
+
 ## Ce qui fonctionne (1.1)
 
 | Sujet | État |

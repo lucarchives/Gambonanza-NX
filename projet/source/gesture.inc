@@ -3,7 +3,7 @@ static struct {
  HTarget origin,last;
  int single,pending,stock,placing,settling;
  HTarget drop;
- int finger,active,repeat,drag,moved,dirty,ending,release_a,physical_a,raw,started;
+ int finger,active,repeat,drag,moved,dirty,ending,release_a,physical_a,raw,started,pass,tries;
  float x,y,px,py;
  int64_t keytime;
 } hg;
@@ -31,7 +31,8 @@ static void hheld(int held){
  H1(hinstance(hx.pad),"set_Held",&value);
 }
 static int htouch(InjectFn fn,const TouchSet *s,int action,int idx){
- if(touch_only || hg.raw)return 0;
+ if(touch_only || hg.raw || (hg.pass && action!=ACT_DOWN))return 0;
+ hg.pass=0;
  if(slide.slider){
   if(action==ACT_DOWN)hslide_end();
   else{
@@ -46,7 +47,13 @@ static int htouch(InjectFn fn,const TouchSet *s,int action,int idx){
  if(action==ACT_DOWN){
   hg.pending=0;
   if(hg.drag||hg.ending)return 1;
-  if(!hinit()){diag_log("HYBRID unavailable; original touch");hg.raw=1;return 0;}
+  /* IL2CPP may not be ready yet: this gesture uses the original touch path
+     and the next one tries again. Give up only after repeated failures. */
+  if(!hinit()){
+   hg.pass=1;
+   if(++hg.tries>=20){hg.raw=1;diag_log("HYBRID unavailable; original touch");}
+   return 0;
+  }
   hg.placing=0;
   if(hg.stock){
    if(hstate()!=hg.origin.state || !hbool(H0(hinstance(hx.pad),"get_Held")))hg.stock=0;
